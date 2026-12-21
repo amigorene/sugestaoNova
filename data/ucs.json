@@ -1,18 +1,19 @@
-﻿[
+[
     {
-        "codigo": "9950",
-        "nome": "ÁGUA E SAÚDE",
-        "area": "Exatas",
-        "descricao": "Fundamentos de estatística aplicada.",
+        "codigos": "UC001",
+        "nome": "EstatísticaXXX",
+        "area": "Matemática e EstatísticaY",
+        "descricaoX": "FUVI.",
         "carga_horaria": {
-            "teorica": 0,
-            "pratica": 80,
-            "extensao": 80,
-            "total": 80
+            "teorica": 10,
+            "pratica": 10,
+            "extensao": 10,
+            "total": 30
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA AMBIENTAL (E)"
+                "curso": "BICT Mar",
+                "semestre": 99
             }
         ],
         "observacoes": [
@@ -22,25 +23,23 @@
             "estatística",
             "dados"
         ],
-        "recomendacoes": [
-            "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA I",
-            "SISTEMAS DE ESGOTAMENTO SANITÁRIO E TRATAMENTO DE ÁGUA RESIDUÁRIA II"
-        ]
+        "recomendacoes": []
     },
     {
-        "codigo": "10962",
-        "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
-        "area": "Biologicas",
+        "codigo": "UC002",
+        "nome": "Inteligência Artificial",
+        "area": "Ciência de Dados",
         "descricao": "Introdução à Inteligência Artificial.",
         "carga_horaria": {
-            "teorica": 30,
-            "pratica": 10,
-            "extensao": 40,
-            "total": 
+            "teorica": 40,
+            "pratica": 20,
+            "extensao": 0,
+            "total": 60
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA (E)"
+                "curso": "Engenharia Ambiental",
+                "semestre": 5
             }
         ],
         "observacoes": [
@@ -51,27 +50,25 @@
             "algoritmos"
         ],
         "recomendacoes": [
-            "BIODIVERSIDADE MARINHA II",
-            "BIODIVERSIDADE MARINHA I",
-            "FUNCIONAMENTO DA VIDA II",
-            "FUNCIONAMENTO DA VIDA I",
-            "ICTIOLOGIA E BIODIVERSIDADE COSTEIRA"
+            "UC001",
+            "UC003"
         ]
     },
     {
-        "codigo": "6469",
-        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
-        "area": "Exatas",
+        "codigo": "UC003",
+        "nome": "Machine Learning",
+        "area": "Ciência de Dados",
         "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
         "carga_horaria": {
-            "teorica": 60,
+            "teorica": 40,
             "pratica": 20,
-            "extensao": 80,
-            "total": 
+            "extensao": 10,
+            "total": 70
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)"
+                "curso": "Engenharia de Petróleo",
+                "semestre": 6
             }
         ],
         "observacoes": [
@@ -83,87 +80,8 @@
             "ia"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
-            "FENÔMENOS ELETROMAGNÉTICOS",
-            "CONCEITOS DE SISTEMAS DE INFORMAÇÃO",
-            "FENÔMENOS TÉRMICOS",
-            "TERMODINÂMICA",
-            "CIÊNCIAS ATMOSFÉRICAS"
-        ]
-    },
-    {
-        "codigo": "10768",
-        "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
-        "area": "Exatas",
-        "descricao": "de",
-        "carga_horaria": {
-            "teorica": 60,
-            "pratica": 20,
-            "extensao": 80,
-            "total": 
-        },
-        "ofertas": [
-            {
-                "curso": "Bict-Mar (1), ENGENHARIA DE PETRÓLEO (1), ENGENHARIA AMBIENTAL (1), OCEANOGRAFIA (1)"
-            }
-        ],
-        "observacoes": [
-            "k"
-        ],
-        "palavras_chave": [
-        ],
-        "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
-        ]
-    },
-    {
-        "codigo": "5964",
-        "nome": "BIOGEOQUÍMICA AMBIENTAL",
-        "area": "Exatas",
-        "descricao": "de",
-        "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 40,
-            "total": 
-        },
-        "ofertas": [
-            {
-                "curso": "Bict-Mar (E), ENGENHARIA DE PETRÓLEO (E), OCEANOGRAFIA (6)"
-            }
-        ],
-        "observacoes": [
-            "h"
-        ],
-        "palavras_chave": [
-        ],
-        "recomendacoes": [
-            "QUÍMICA GERAL E INORGÂNICA",
-            "FENÔMENOS FÍSICO-QUÍMICOS"
-        ]
-    },
-    {
-        "codigo": "5303",
-        "nome": "BIOLOGIA MOLECULAR BÁSICA",
-        "area": "Biologicas",
-        "descricao": "dss",
-        "carga_horaria": {
-            "teorica": 0,
-            "pratica": 40,
-            "extensao": 40,
-            "total": 
-        },
-        "ofertas": [
-            {
-                "curso": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)"
-            }
-        ],
-        "observacoes": [
-        ],
-        "palavras_chave": [
-        ],
-        "recomendacoes": [
-            "FUNDAMENTOS DA BIOLOGIA"
+            "UC001",
+            "UC002"
         ]
     }
 ]
