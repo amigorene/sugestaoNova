@@ -114,7 +114,7 @@
             "UC002"
         ]
     }{
-        "codigos": "UC005",
+        "codigo": "UC005",
         "nome": "ÁGUA E SAÚDE",
         "area": "Exatas",
         "descricao": "Fundamentos de estatística aplicada.",
