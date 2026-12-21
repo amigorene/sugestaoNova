@@ -1,9 +1,9 @@
 [
     {
         "codigo": "UC001",
-        "nome": "Estatística",
+        "nome": "EstatísticaS",
         "area": "Matemática e EstatísticaY",
-        "descricaoX": "FUVI.",
+        "descricao": "FUVI.",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 10,
