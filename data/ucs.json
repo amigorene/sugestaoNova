@@ -113,7 +113,8 @@
             "UC001",
             "UC002"
         ]
-    }{
+    },
+    {
         "codigo": "UC005",
         "nome": "ÁGUA E SAÚDE",
         "area": "Exatas",
