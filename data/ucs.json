@@ -1,7 +1,7 @@
 [
     {
         "codigo": "UC001",
-        "nome": "Estatística4",
+        "nome": "Estatística5",
         "area": "Matemática e EstatísticaY",
         "descricao": "FUVI.",
         "carga_horaria": {
@@ -112,6 +112,33 @@
         "recomendacoes": [
             "UC001",
             "UC002"
+        ]
+    }{
+        "codigos": "UC005",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Exatas",
+        "descricao": "Fundamentos de estatística aplicada.",
+        "carga_horaria": {
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA AMBIENTAL (E)"
+            }
+        ],
+        "observacoes": [
+            "Base para disciplinas analíticas."
+        ],
+        "palavras_chave": [
+            "estatística",
+            "dados"
+        ],
+        "recomendacoes": [
+            "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA I",
+            "SISTEMAS DE ESGOTAMENTO SANITÁRIO E TRATAMENTO DE ÁGUA RESIDUÁRIA II"
         ]
     }
 ]
