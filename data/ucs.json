@@ -92,7 +92,7 @@
         ]
     },
     {
-        "codigo": "10768",
+        "codigos": "10768",
         "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
         "area": "Exatas",
         "descricao": "de",
@@ -117,7 +117,7 @@
         ]
     },
     {
-        "codigo": "5964",
+        "codigos": "5964",
         "nome": "BIOGEOQUÍMICA AMBIENTAL",
         "area": "Exatas",
         "descricao": "de",
@@ -143,7 +143,7 @@
         ]
     },
     {
-        "codigo": "5303",
+        "codigos": "5303",
         "nome": "BIOLOGIA MOLECULAR BÁSICA",
         "area": "Biologicas",
         "descricao": "dss",
