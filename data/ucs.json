@@ -1,6 +1,6 @@
 [
     {
-        "codigo": "9950",
+        "codigos": "9950",
         "nome": "ÁGUA E SAÚDE",
         "area": "Exatas",
         "descricao": "Fundamentos de estatística aplicada.",
@@ -28,7 +28,7 @@
         ]
     },
     {
-        "codigo": "10962",
+        "codigos": "10962",
         "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
         "area": "Biologicas",
         "descricao": "Introdução à Inteligência Artificial.",
@@ -59,7 +59,7 @@
         ]
     },
     {
-        "codigo": "6469",
+        "codigos": "6469",
         "nome": "APROVEITAMENTO DE RECURSO SOLAR",
         "area": "Exatas",
         "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
