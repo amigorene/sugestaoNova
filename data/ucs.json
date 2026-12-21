@@ -1,7 +1,7 @@
 [
     {
         "codigo": "UC001",
-        "nome": "EstatísticaS",
+        "nome": "Estatística4",
         "area": "Matemática e EstatísticaY",
         "descricao": "FUVI.",
         "carga_horaria": {
@@ -68,6 +68,36 @@
         "ofertas": [
             {
                 "curso": "Engenharia de Petróleo",
+                "semestre": 6
+            }
+        ],
+        "observacoes": [
+            "Python recomendado."
+        ],
+        "palavras_chave": [
+            "python",
+            "dados",
+            "ia"
+        ],
+        "recomendacoes": [
+            "UC001",
+            "UC002"
+        ]
+    },
+    {
+        "codigo": "UC004",
+        "nome": "Machine Learning4",
+        "area": "Ciência de Dados4",
+        "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 20,
+            "extensao": 10,
+            "total": 70
+        },
+        "ofertas": [
+            {
+                "curso": "Engenharia de Petróleo4",
                 "semestre": 6
             }
         ],
