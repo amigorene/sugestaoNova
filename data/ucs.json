@@ -1,6 +1,6 @@
 [
     {
-        "codigos": "UC001",
+        "codigo": "UC001",
         "nome": "ÁGUA E SAÚDE",
         "area": "Exatas",
         "descricao": "Fundamentos de estatística aplicada.",
@@ -29,7 +29,7 @@
         ]
     },
     {
-        "codigos": "UC002",
+        "codigo": "UC002",
         "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
         "area": "Biologicas",
         "descricao": "Introdução à Inteligência Artificial.",
@@ -61,7 +61,7 @@
         ]
     },
     {
-        "codigos": "UC003",
+        "codigo": "UC003",
         "nome": "APROVEITAMENTO DE RECURSO SOLAR",
         "area": "Exatas",
         "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
@@ -95,7 +95,7 @@
         ]
     },
     {
-        "codigos": "UC004",
+        "codigo": "UC004",
         "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
         "area": "Exatas",
         "descricao": "de",
@@ -148,7 +148,7 @@
         ]
     },
     {
-        "codigos": "UC006",
+        "codigo": "UC006",
         "nome": "BIOLOGIA MOLECULAR BÁSICA",
         "area": "Biologicas",
         "descricao": "dss",
