@@ -24,5 +24,64 @@
             "dados"
         ],
         "recomendacoes": []
+    },
+    {
+        "codigo": "UC002",
+        "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
+        "area": "Biologicas",
+        "descricao": "Introdução à Inteligência Artificial.",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 20,
+            "extensao": 0,
+            "total": 60
+        },
+        "ofertas": [
+            {
+                "curso": "Engenharia Ambiental",
+                "semestre": 5
+            }
+        ],
+        "observacoes": [
+            "Conhecimentos de programação são recomendados."
+        ],
+        "palavras_chave": [
+            "ia",
+            "algoritmos"
+        ],
+        "recomendacoes": [
+            "UC001",
+            "UC003"
+        ]
+    },
+    {
+        "codigo": "UC003",
+        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
+        "area": "Exatas",
+        "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 20,
+            "extensao": 10,
+            "total": 70
+        },
+        "ofertas": [
+            {
+                "curso": "Engenharia de Petróleo",
+                "semestre": 6
+            }
+        ],
+        "observacoes": [
+            "Python recomendado."
+        ],
+        "palavras_chave": [
+            "python",
+            "dados",
+            "ia"
+        ],
+        "recomendacoes": [
+            "UC001",
+            "UC002"
+        ]
     }
 ]
