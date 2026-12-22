@@ -12,7 +12,7 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA AMBIENTAL (E)",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": 99
             }
         ],
@@ -38,11 +38,11 @@
             "teorica": 30,
             "pratica": 10,
             "extensao": 40,
-            "total": 
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA (E)",
+                "curso": "OCEANOGRAFIA",
                 "semestre": 99
             }
         ],
@@ -71,11 +71,11 @@
             "teorica": 60,
             "pratica": 20,
             "extensao": 80,
-            "total": 
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
+                "curso": "ENGENHARIA DE PETRÓLEO",
                 "semestre": 99
             }
         ],
@@ -106,11 +106,11 @@
             "teorica": 60,
             "pratica": 20,
             "extensao": 80,
-            "total": 
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (1), ENGENHARIA DE PETRÓLEO (1), ENGENHARIA AMBIENTAL (1), OCEANOGRAFIA (1)",
+                "curso": "Bict-Mar",
                 "semestre": 99
             }
         ],
@@ -133,11 +133,11 @@
             "teorica": 28,
             "pratica": 12,
             "extensao": 40,
-            "total": 
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (E), ENGENHARIA DE PETRÓLEO (E), OCEANOGRAFIA (6)",
+                "curso": "Bict-Mar OCEANOGRAFIA (6)",
                 "semestre": 99
             }
         ],
@@ -161,11 +161,11 @@
             "teorica": 0,
             "pratica": 40,
             "extensao": 40,
-            "total": 
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)",
+                "curso": "Bict-Mar (E) OCEANOGRAFIA (E)",
                 "semestre": 99
             }
         ],
