@@ -165,7 +165,8 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)"
+                "curso": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)",
+                "semestre": 99
             }
         ],
         "observacoes": [
