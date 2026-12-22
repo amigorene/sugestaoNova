@@ -5,10 +5,10 @@
         "area": "Exatas",
         "descricao": "Fundamentos de estatística aplicada.",
         "carga_horaria": {
-            "teorica": 10,
-            "pratica": 10,
-            "extensao": 10,
-            "total": 30
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
@@ -23,7 +23,11 @@
             "estatística",
             "dados"
         ],
-        "recomendacoes": []
+        "recomendacoes": [
+            "UC006",
+            "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA I",
+            "SISTEMAS DE ESGOTAMENTO SANITÁRIO E TRATAMENTO DE ÁGUA RESIDUÁRIA II"
+        ]
     },
     {
         "codigo": "UC002",
@@ -31,15 +35,15 @@
         "area": "Biologicas",
         "descricao": "Introdução à Inteligência Artificial.",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 20,
-            "extensao": 0,
-            "total": 60
+            "teorica": 30,
+            "pratica": 10,
+            "extensao": 40,
+            "total": 
         },
         "ofertas": [
             {
-                "curso": "Engenharia Ambiental",
-                "semestre": 5
+                "curso": "OCEANOGRAFIA (E)",
+                "semestre": 99
             }
         ],
         "observacoes": [
@@ -51,7 +55,11 @@
         ],
         "recomendacoes": [
             "UC001",
-            "UC003"
+            "BIODIVERSIDADE MARINHA II",
+            "BIODIVERSIDADE MARINHA I",
+            "FUNCIONAMENTO DA VIDA II",
+            "FUNCIONAMENTO DA VIDA I",
+            "ICTIOLOGIA E BIODIVERSIDADE COSTEIRA"
         ]
     },
     {
@@ -60,15 +68,15 @@
         "area": "Exatas",
         "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
         "carga_horaria": {
-            "teorica": 40,
+            "teorica": 60,
             "pratica": 20,
-            "extensao": 10,
-            "total": 70
+            "extensao": 80,
+            "total": 
         },
         "ofertas": [
             {
-                "curso": "Engenharia de Petróleo",
-                "semestre": 6
+                "curso": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
+                "semestre": 99
             }
         ],
         "observacoes": [
@@ -80,8 +88,94 @@
             "ia"
         ],
         "recomendacoes": [
-            "UC001",
-            "UC002"
+            "UC002",
+            "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
+            "FENÔMENOS ELETROMAGNÉTICOS",
+            "CONCEITOS DE SISTEMAS DE INFORMAÇÃO",
+            "FENÔMENOS TÉRMICOS",
+            "TERMODINÂMICA",
+            "CIÊNCIAS ATMOSFÉRICAS"
+        ]
+    },
+    {
+        "codigo": "UC004",
+        "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
+        "area": "Exatas",
+        "descricao": "de",
+        "carga_horaria": {
+            "teorica": 60,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar (1), ENGENHARIA DE PETRÓLEO (1), ENGENHARIA AMBIENTAL (1), OCEANOGRAFIA (1)",
+                "semestre": 99
+            }
+        ],
+        "observacoes": [
+            "k"
+        ],
+        "palavras_chave": [
+        ],
+        "recomendacoes": [
+            "UC003",
+            "PODE SER CURSADA EM QUALQUER TERMO"
+        ]
+    },
+    {
+        "codigo": "UC005",
+        "nome": "BIOGEOQUÍMICA AMBIENTAL",
+        "area": "Exatas",
+        "descricao": "de",
+        "carga_horaria": {
+            "teorica": 28,
+            "pratica": 12,
+            "extensao": 40,
+            "total": 
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar (E), ENGENHARIA DE PETRÓLEO (E), OCEANOGRAFIA (6)",
+                "semestre": 99
+            }
+        ],
+        "observacoes": [
+            "h"
+        ],
+        "palavras_chave": [
+        ],
+        "recomendacoes": [
+            "UC004",
+            "QUÍMICA GERAL E INORGÂNICA",
+            "FENÔMENOS FÍSICO-QUÍMICOS"
+        ]
+    },
+    {
+        "codigo": "UC006",
+        "nome": "BIOLOGIA MOLECULAR BÁSICA",
+        "area": "Biologicas",
+        "descricao": "dss",
+        "carga_horaria": {
+            "teorica": 0,
+            "pratica": 40,
+            "extensao": 40,
+            "total": 
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+        ],
+        "recomendacoes": [
+            "UC005",
+            "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
+            "FUNDAMENTOS DA BIOLOGIA"
         ]
     }
 ]
