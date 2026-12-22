@@ -1,9 +1,9 @@
 [
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDE",
+        "nome": "ÁGUA E SAÚDEss",
         "area": "Exatas",
-        "descricao": "Fundamentos de estatística aplicada.",
+        "descricao": "ENGENHARIA AMBIENTAL (E)",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -12,15 +12,14 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA AMBIENTAL (E)"
+                "curso": "ENGENHARIA AMBIENTAL"
             }
         ],
         "observacoes": [
             "Base para disciplinas analíticas."
         ],
         "palavras_chave": [
-            "estatística",
-            "dados"
+            "BICT"
         ],
         "recomendacoes": [
             "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA I",
@@ -31,7 +30,7 @@
         "codigo": "10962",
         "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
         "area": "Biologicas",
-        "descricao": "Introdução à Inteligência Artificial.",
+        "descricao": "OCEANOGRAFIA (E)",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -40,15 +39,14 @@
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA (E)"
+                "curso": "OCEANOGRAFIA"
             }
         ],
         "observacoes": [
             "Conhecimentos de programação são recomendados."
         ],
         "palavras_chave": [
-            "ia",
-            "algoritmos"
+            "BICT"
         ],
         "recomendacoes": [
             "BIODIVERSIDADE MARINHA II",
@@ -62,7 +60,7 @@
         "codigo": "6469",
         "nome": "APROVEITAMENTO DE RECURSO SOLAR",
         "area": "Exatas",
-        "descricao": "Aprendizado de máquina supervisionado e não supervisionado.",
+        "descricao": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -71,16 +69,14 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)"
+                "curso": "ENGENHARIA DE PETRÓLEO"
             }
         ],
         "observacoes": [
             "Python recomendado."
         ],
         "palavras_chave": [
-            "python",
-            "dados",
-            "ia"
+            "BICT"
         ],
         "recomendacoes": [
             "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
@@ -95,7 +91,7 @@
         "codigo": "10768",
         "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
         "area": "Exatas",
-        "descricao": "de",
+        "descricao": "Bict-Mar (1), ENGENHARIA DE PETRÓLEO (1), ENGENHARIA AMBIENTAL (1), OCEANOGRAFIA (1)",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -104,14 +100,14 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (1), ENGENHARIA DE PETRÓLEO (1), ENGENHARIA AMBIENTAL (1), OCEANOGRAFIA (1)"
+                "curso": "Bict-Mar"
             }
         ],
         "observacoes": [
             "teste1"
         ],
         "palavras_chave": [
-            "t1"
+            "BICT"
         ],
         "recomendacoes": [
             "PODE SER CURSADA EM QUALQUER TERMO"
@@ -121,7 +117,7 @@
         "codigo": "5964",
         "nome": "BIOGEOQUÍMICA AMBIENTAL",
         "area": "Exatas",
-        "descricao": "de",
+        "descricao": "Bict-Mar (E), ENGENHARIA DE PETRÓLEO (E), OCEANOGRAFIA (6)",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -130,17 +126,16 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (E), ENGENHARIA DE PETRÓLEO (E), OCEANOGRAFIA (6)"
+                "curso": "Bict-Mar"
             }
         ],
         "observacoes": [
             "teste2"
         ],
         "palavras_chave": [
-            "t2"
+            "BICT"
         ],
         "recomendacoes": [
-            "5303",
             "QUÍMICA GERAL E INORGÂNICA",
             "FENÔMENOS FÍSICO-QUÍMICOS"
         ]
@@ -149,7 +144,7 @@
         "codigo": "5303",
         "nome": "BIOLOGIA MOLECULAR BÁSICA",
         "area": "Biologicas",
-        "descricao": "dss",
+        "descricao": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -158,18 +153,48 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)"
+                "curso": "Bict-Mar"
             }
         ],
         "observacoes": [
             "nada"
         ],
         "palavras_chave": [
-            "ss"
+            "BICT"
         ],
         "recomendacoes": [
-            "6469",
             "FUNDAMENTOS DA BIOLOGIA"
+        ]
+    },
+    {
+        "codigo": "6469",
+        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
+        "area": "Exatas",
+        "descricao": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
+        "carga_horaria": {
+            "teorica": 60,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 160
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA AMBIENTAL"
+            }
+        ],
+        "observacoes": [
+            "Python recomendado."
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
+            "FENÔMENOS ELETROMAGNÉTICOS",
+            "CONCEITOS DE SISTEMAS DE INFORMAÇÃO",
+            "FENÔMENOS TÉRMICOS",
+            "TERMODINÂMICA",
+            "CIÊNCIAS ATMOSFÉRICAS"
         ]
     }
 ]
