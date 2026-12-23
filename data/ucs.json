@@ -1,7 +1,7 @@
 ﻿[
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDE zzz",
+        "nome": "ÁGUA E SAÚDEjj",
         "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
@@ -199,6 +199,7 @@
             "Bict"
         ],
         "recomendacoes": [
+            "5303",
             "ÁGUA E SAÚDE nova"
         ]
     }
