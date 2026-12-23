@@ -69,10 +69,7 @@
         },
         "ofertas": [
             {
-                "curso": [
-                    "ENGENHARIA DE PETRÓLEO",
-                    "ENGENHARIA AMBIENTAL"
-                ],
+                "curso": "ENGENHARIA DE PETRÓLEO"
             }
         ],
         "observacoes": [
