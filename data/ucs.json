@@ -298,7 +298,7 @@
     },
     {
         "codigo": "5951",
-        "nome": "CLIMATOLOGIA",
+        "nome": "CLIMATOLOGIA 10",
         "area": "Exata",
         "descricao": "aaa",
         "carga_horaria": {
@@ -337,7 +337,7 @@
     },
     {
         "codigo": "6133",
-        "nome": "CULTIVO DE ORGANISMOS AQUÁTICOS",
+        "nome": "CULTIVO DE ORGANISMOS AQUÁTICOS 11",
         "area": "Exata",
         "descricao": "aaa",
         "carga_horaria": {
@@ -518,100 +518,6 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
         "recomendacoes": [
             "5546",
             "5951"
-        ]
-    },
-    {
-        "codigo": "10803",
-        "nome": "ENGENHARIA DE RESERVATÓRIO DE PETRÓLEO",
-        "area": "Exata",
-        "descricao": "aaa",
-        "carga_horaria": {
-            "teorica": 40,
-            "pratica": 40,
-            "extensao": 0,
-            "total": 80
-        },
-        "ofertas": [
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "9"
-            }
-        ],
-        "observacoes": [
-        ],
-        "palavras_chave": [
-            "BICT"
-        ],
-        "recomendacoes": [
-            "5522",
-            "6194",
-            "10780"
-        ]
-    },
-    {
-        "codigo": "10805",
-        "nome": "ENGENHARIA SUBMARINA",
-        "area": "Exata",
-        "descricao": "aaa",
-        "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
-        },
-        "ofertas": [
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "10"
-            }
-        ],
-        "observacoes": [
-        ],
-        "palavras_chave": [
-            "BICT"
-        ],
-        "recomendacoes": [
-        ]
-    },
-    {
-        "codigo": "10783",
-        "nome": "EQUAÇÕES DIFERENCIAIS I",
-        "area": "Exata",
-        "descricao": "aaa",
-        "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
-        },
-        "ofertas": [
-            {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "4"
-            },
-            {
-                "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "4"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "4"
-            }
-        ],
-        "observacoes": [
-            "Pode ser cursada junto com FVV II, que também será ofertada em 2026/2."
-        ],
-        "palavras_chave": [
-            "BICT"
-        ],
-        "recomendacoes": [
-            "4820",
-            "6202",
-            "10780"
         ]
     }
 ]
