@@ -1,7 +1,7 @@
 [
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDEss",
+        "nome": "ÁGUA E SAÚDEee",
         "area": "Exatas",
         "descricao": "ENGENHARIA AMBIENTAL (E)",
         "carga_horaria": {
@@ -13,6 +13,7 @@
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL"
+                "semestre": "2"
             }
         ],
         "observacoes": [
@@ -40,6 +41,7 @@
         "ofertas": [
             {
                 "curso": "OCEANOGRAFIA"
+                "semestre": "5"
             }
         ],
         "observacoes": [
@@ -58,7 +60,7 @@
     },
     {
         "codigo": "6469",
-        "nome": "APROVEITAMENTO DE RECURSO SOLAR2",
+        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
         "area": "Exatas",
         "descricao": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
         "carga_horaria": {
@@ -69,10 +71,8 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO2"
-            },
-            {
-                "curso": "ENGENHARIA Nova"
+                "curso": "ENGENHARIA DE PETRÓLEO"
+                "semestre": "6"
             }
         ],
         "observacoes": [
@@ -104,6 +104,7 @@
         "ofertas": [
             {
                 "curso": "Bict-Mar"
+                "semestre": "1"
             }
         ],
         "observacoes": [
@@ -130,6 +131,7 @@
         "ofertas": [
             {
                 "curso": "Bict-Mar"
+                "semestre": "1"
             }
         ],
         "observacoes": [
@@ -157,6 +159,7 @@
         "ofertas": [
             {
                 "curso": "Bict-Mar"
+                "semestre": "1"
             }
         ],
         "observacoes": [
@@ -183,6 +186,7 @@
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL"
+                "semestre": "6"
             }
         ],
         "observacoes": [
