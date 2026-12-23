@@ -1,7 +1,7 @@
 [
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDEee",
+        "nome": "ÁGUA E SAÚDEok",
         "area": "Exatas",
         "descricao": "ENGENHARIA AMBIENTAL (E)",
         "carga_horaria": {
@@ -41,7 +41,7 @@
         "ofertas": [
             {
                 "curso": "OCEANOGRAFIA",
-                "semestre": "5"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -72,7 +72,11 @@
         "ofertas": [
             {
                 "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "6"
+                "semestre": "E"
+            },
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -104,7 +108,7 @@
         "ofertas": [
             {
                 "curso": "Bict-Mar",
-                "semestre": "1"
+                "semestre": "2"
             }
         ],
         "observacoes": [
@@ -131,7 +135,7 @@
         "ofertas": [
             {
                 "curso": "Bict-Mar",
-                "semestre": "1"
+                "semestre": "3"
             }
         ],
         "observacoes": [
@@ -159,7 +163,7 @@
         "ofertas": [
             {
                 "curso": "Bict-Mar",
-                "semestre": "1"
+                "semestre": "5"
             }
         ],
         "observacoes": [
@@ -170,38 +174,6 @@
         ],
         "recomendacoes": [
             "FUNDAMENTOS DA BIOLOGIA"
-        ]
-    },
-    {
-        "codigo": "6469",
-        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
-        "area": "Exatas",
-        "descricao": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
-        "carga_horaria": {
-            "teorica": 60,
-            "pratica": 20,
-            "extensao": 80,
-            "total": 160
-        },
-        "ofertas": [
-            {
-                "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "6"
-            }
-        ],
-        "observacoes": [
-            "Python recomendado."
-        ],
-        "palavras_chave": [
-            "BICT"
-        ],
-        "recomendacoes": [
-            "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
-            "FENÔMENOS ELETROMAGNÉTICOS",
-            "CONCEITOS DE SISTEMAS DE INFORMAÇÃO",
-            "FENÔMENOS TÉRMICOS",
-            "TERMODINÂMICA",
-            "CIÊNCIAS ATMOSFÉRICAS"
         ]
     }
 ]
