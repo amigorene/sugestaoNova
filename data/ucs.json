@@ -1,9 +1,9 @@
 [
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDEok",
+        "nome": "ÁGUA E SAÚDE nova",
         "area": "Exatas",
-        "descricao": "ENGENHARIA AMBIENTAL (E)",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -31,7 +31,7 @@
         "codigo": "10962",
         "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
         "area": "Biologicas",
-        "descricao": "OCEANOGRAFIA (E)",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -62,7 +62,7 @@
         "codigo": "6469",
         "nome": "APROVEITAMENTO DE RECURSO SOLAR",
         "area": "Exatas",
-        "descricao": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -98,7 +98,7 @@
         "codigo": "10768",
         "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
         "area": "Exatas",
-        "descricao": "Bict-Mar (1), ENGENHARIA DE PETRÓLEO (1), ENGENHARIA AMBIENTAL (1), OCEANOGRAFIA (1)",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -125,7 +125,7 @@
         "codigo": "5964",
         "nome": "BIOGEOQUÍMICA AMBIENTAL",
         "area": "Exatas",
-        "descricao": "Bict-Mar (E), ENGENHARIA DE PETRÓLEO (E), OCEANOGRAFIA (6)",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -153,7 +153,7 @@
         "codigo": "5303",
         "nome": "BIOLOGIA MOLECULAR BÁSICA",
         "area": "Biologicas",
-        "descricao": "Bict-Mar (E), ENGENHARIA AMBIENTAL (E), OCEANOGRAFIA (E)",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
