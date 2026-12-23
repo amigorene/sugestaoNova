@@ -1,9 +1,9 @@
-﻿[
+[
     {
         "codigo": "9950",
         "nome": "ÁGUA E SAÚDE",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -29,8 +29,8 @@
     {
         "codigo": "10962",
         "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -59,8 +59,8 @@
     {
         "codigo": "6469",
         "nome": "APROVEITAMENTO DE RECURSO SOLAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -94,8 +94,8 @@
     {
         "codigo": "10768",
         "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -133,8 +133,8 @@
     {
         "codigo": "5964",
         "nome": "BIOGEOQUÍMICA AMBIENTAL",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -169,8 +169,8 @@
     {
         "codigo": "5303",
         "nome": "BIOLOGIA MOLECULAR BÁSICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -204,8 +204,8 @@
     {
         "codigo": "9926",
         "nome": "CARACTERIZAÇÃO DOS PARÂMETROS DE QUALIDADE DA ÁGUA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -236,8 +236,8 @@
     {
         "codigo": "8001",
         "nome": "CATÁLISE HETEROGÊNEA E ADSORVENTES INDUSTRIAIS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -268,8 +268,8 @@
     {
         "codigo": "9928",
         "nome": "CINÉTICA E REATORES QUÍMICOS E BIOQUÍMICO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -300,8 +300,8 @@
     {
         "codigo": "5951",
         "nome": "CLIMATOLOGIA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -339,8 +339,8 @@
     {
         "codigo": "6133",
         "nome": "CULTIVO DE ORGANISMOS AQUÁTICOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 36,
             "pratica": 4,
@@ -370,8 +370,8 @@
     {
         "codigo": "10329",
         "nome": "DINÂMICA DOS OCEANOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -400,8 +400,8 @@
     {
         "codigo": "9959",
         "nome": "DIREITO DO PETRÓLEO, GÁS E RECURSOS RENOVÁVEIS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 0,
@@ -426,8 +426,8 @@
     {
         "codigo": "10889",
         "nome": "ECOLOGIA MICROBIANA MARINHA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -453,8 +453,8 @@
     {
         "codigo": "5011",
         "nome": "EMPREENDEDORISMO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 16,
             "pratica": 24,
@@ -496,8 +496,8 @@
     {
         "codigo": "10787",
         "nome": "ENGENHARIA DA QUALIDADE DO AR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -525,8 +525,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "10803",
         "nome": "ENGENHARIA DE RESERVATÓRIO DE PETRÓLEO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -553,8 +553,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "10805",
         "nome": "ENGENHARIA SUBMARINA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -579,8 +579,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "10783",
         "nome": "EQUAÇÕES DIFERENCIAIS I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -620,8 +620,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "5081",
         "nome": "FENÔMENOS DO CONTÍNUO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -661,8 +661,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "6132",
         "nome": "FENÔMENOS ELETROMAGNÉTICOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -702,8 +702,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "5309",
         "nome": "FENÔMENOS FÍSICO-QUÍMICOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -746,8 +746,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "4814",
         "nome": "FENÔMENOS MECÂNICOS I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -785,8 +785,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "4960",
         "nome": "FENÔMENOS MECÂNICOS II",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -825,8 +825,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "5526",
         "nome": "FENÔMENOS TÉRMICOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -870,8 +870,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "10771",
         "nome": "FÍSICA GERAL",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -908,8 +908,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "9559",
         "nome": "FLUÍDOS DE PERFURAÇÃO E COMPLETAÇÃO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -935,8 +935,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
     {
         "codigo": "4820",
         "nome": "FUNÇÕES DE UMA VARIÁVEL",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 80,
             "pratica": 0,
@@ -975,8 +975,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6202",
         "nome": "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 80,
             "pratica": 0,
@@ -1015,8 +1015,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10780",
         "nome": "FUNÇÕES DE VÁRIAS VARIÁVEIS II",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1051,8 +1051,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10976",
         "nome": "GEOFÍSICA AMBIENTAL",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1082,8 +1082,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10423",
         "nome": "GEOFÍSICA APLICADA A EXPLORAÇÃO DE HIDROCARBONETOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1113,8 +1113,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10156",
         "nome": "GEOFÍSICA GERAL E APLICAÇÕES ÀS CIÊNCIAS DO MAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -1147,8 +1147,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "7968",
         "nome": "GEOLOGIA DO QUATERNÁRIO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1185,8 +1185,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6153",
         "nome": "GEOLOGIA MARINHA COSTEIRA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -1223,8 +1223,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5957",
         "nome": "GEOPROCESSAMENTO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -1262,8 +1262,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5541",
         "nome": "GESTÃO COSTEIRA INTEGRADA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1292,8 +1292,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9934",
         "nome": "GESTÃO ECOSSISTÊMICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1327,8 +1327,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6270",
         "nome": "HIDRÁULICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1358,8 +1358,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9941",
         "nome": "HIDROLOGIA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1386,8 +1386,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9936",
         "nome": "INFRAESTRUTURA PORTUÁRIA I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1414,8 +1414,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10331",
         "nome": "INTERAÇÃO OCEANO-ATMOSFERA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1442,8 +1442,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "4823",
         "nome": "INTERAÇÕES HOMEM-TECNOLOGIA-AMBIENTE",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1480,8 +1480,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5295",
         "nome": "INTRODUÇÃO À AQUICULTURA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 36,
             "pratica": 4,
@@ -1519,8 +1519,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "7965",
         "nome": "INTRODUÇÃO A BANCO DE DADOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1557,8 +1557,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "7634",
         "nome": "INTRODUÇÃO À DINÂMICA DOS OCEANOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1602,8 +1602,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "7966",
         "nome": "INTRODUÇÃO À MINERAÇÃO DE DADOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1640,8 +1640,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5543",
         "nome": "INTRODUÇÃO AOS PROCESSOS QUÍMICOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1686,8 +1686,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10781",
         "nome": "LABORATÓRIO DE FENÔMENOS DA FÍSICA I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -1726,8 +1726,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10782",
         "nome": "LABORATÓRIO DE FENÔMENOS DA FÍSICA II",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -1764,8 +1764,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9565",
         "nome": "MÉTODOS PARA ANÁLISE DE PETRÓLEO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1791,8 +1791,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6150",
         "nome": "MODELAGEM NUMÉRICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1832,8 +1832,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10330",
         "nome": "ONDAS NO MAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1864,8 +1864,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10798",
         "nome": "OPERAÇÕES UNITÁRIAS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1896,8 +1896,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10797",
         "nome": "PERFURAÇÃO DE POÇOS I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1922,8 +1922,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5087",
         "nome": "PLANEJAMENTO ESTRATÉGICO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1963,8 +1963,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5966",
         "nome": "POLUIÇÃO MARINHA E MÉTODOS INTEGRADOS DE AVALIAÇÃO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2004,8 +2004,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6151",
         "nome": "PRINCÍPIOS DE GEOLOGIA SEDIMENTAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -2042,8 +2042,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9841",
         "nome": "PRINCÍPIOS DE QUÍMICA ORGÂNICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2080,8 +2080,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5290",
         "nome": "PROBABILIDADE E ESTATÍSTICA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2118,8 +2118,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10806",
         "nome": "PROCESSAMENTO PRIMÁRIO DE PETRÓLEO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2144,8 +2144,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "8144",
         "nome": "PRODUÇÃO MAIS LIMPA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2170,8 +2170,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10774",
         "nome": "PTCC BICTMAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 0,
@@ -2196,8 +2196,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9846",
         "nome": "QUÍMICA ANALÍTICA GERAL",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2239,8 +2239,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6468",
         "nome": "REFINO DE PETRÓLEO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -2270,8 +2270,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "7350",
         "nome": "SIMULAÇÃO E MODELAGEM DE RESERVATÓRIOS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 60,
@@ -2299,8 +2299,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10322",
         "nome": "SISTEMAS PELÁGICOS I",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -2330,8 +2330,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9837",
         "nome": "SOCIEDADE E CULTURA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -2368,8 +2368,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9932",
         "nome": "SOCIEDADE HUMANA E MEIO AMBIENTE",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -2398,8 +2398,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9842",
         "nome": "SUSTENTABILIDADE DO OCEANO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -2436,8 +2436,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10775",
         "nome": "TCC I BICTMAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 10,
@@ -2463,8 +2463,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "6955",
         "nome": "TCC I PARA ENGENHARIAS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -2490,8 +2490,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10776",
         "nome": "TCC II BICTMAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 10,
@@ -2517,8 +2517,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "10132",
         "nome": "TÉCNICAS E PRÁTICAS DE NEGOCIAÇÃO",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 70,
@@ -2555,8 +2555,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "9849",
         "nome": "TECNOLOGIAS E ESTRATÉGIAS PARA GESTÃO DE SISTEMAS MARINHOS E COSTEIROS",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -2593,8 +2593,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5531",
         "nome": "TÓPICOS DE DIREITO AMBIENTAL E DIREITO DO MAR",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 36,
             "pratica": 4,
@@ -2633,8 +2633,8 @@ Evite fazer as outras UC's antes desta."
     {
         "codigo": "5982",
         "nome": "TÓPICOS DE HUMANIDADES E INTERFACE COM CIÊNCIA E TECNOLOGIA",
-        "area": "",
-        "descricao": "",
+        "area": "Exata",
+        "descricao": "aaa",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
