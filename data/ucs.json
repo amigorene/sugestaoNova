@@ -12,7 +12,7 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA AMBIENTAL"
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "2"
             }
         ],
@@ -40,7 +40,7 @@
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA"
+                "curso": "OCEANOGRAFIA",
                 "semestre": "5"
             }
         ],
@@ -71,7 +71,7 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO"
+                "curso": "ENGENHARIA DE PETRÓLEO",
                 "semestre": "6"
             }
         ],
@@ -103,7 +103,7 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar"
+                "curso": "Bict-Mar",
                 "semestre": "1"
             }
         ],
@@ -130,7 +130,7 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar"
+                "curso": "Bict-Mar",
                 "semestre": "1"
             }
         ],
@@ -158,7 +158,7 @@
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar"
+                "curso": "Bict-Mar",
                 "semestre": "1"
             }
         ],
@@ -185,7 +185,7 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA AMBIENTAL"
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "6"
             }
         ],
