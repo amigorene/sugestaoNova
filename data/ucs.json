@@ -1,7 +1,7 @@
 [
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDEooooo",
+        "nome": "ÁGUA E SAÚDEmmmmm",
         "area": "Exata",
         "descricao": "aaa",
         "carga_horaria": {
@@ -44,7 +44,7 @@
             }
         ],
         "observacoes": [
-            "teste\nnovo"
+            "teste \n novo"
         ],
         "palavras_chave": [
             "BICT"
