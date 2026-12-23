@@ -231,5 +231,387 @@
             "9836",
             "9846"
         ]
+    },
+    {
+        "codigo": "8001",
+        "nome": "CATÁLISE HETEROGÊNEA E ADSORVENTES INDUSTRIAIS",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 0,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "E"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "10798",
+            "10796",
+            "9836",
+            "5309",
+            "5526",
+            "10432",
+            "5939"
+        ]
+    },
+    {
+        "codigo": "9928",
+        "nome": "CINÉTICA E REATORES QUÍMICOS E BIOQUÍMICO",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 0,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "7"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "10780",
+            "5309",
+            "5526",
+            "5543",
+            "9836",
+            "10432",
+            "5309"
+        ]
+    },
+    {
+        "codigo": "5951",
+        "nome": "CLIMATOLOGIA",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 28,
+            "pratica": 12,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar",
+                "semestre": "E"
+            },
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "E"
+            },
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
+            },
+            {
+                "curso": "OCEANOGRAFIA",
+                "semestre": "E"
+            }
+        ],
+        "observacoes": [
+            "No IMar estão organizadas da seguinte forma: Ciências Atmosféricas - Fenômenos de tempo (escala temporal curta, minutos até poucos dias); Climatologia - Fenômenos climáticos (escala temporal longa, maior que várias semanas) e relação com fenômenos de tempo. Ou seja, como as UCs são dependentes, mas não há pré-requisito, a sugestão é cursar em semestres diferentes primeiro Ciências Atmosféricas e depois Climatologia, pois pode melhorar o aproveitamento."
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "5546"
+        ]
+    },
+    {
+        "codigo": "6133",
+        "nome": "CULTIVO DE ORGANISMOS AQUÁTICOS",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 36,
+            "pratica": 4,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar",
+                "semestre": "E"
+            },
+            {
+                "curso": "OCEANOGRAFIA",
+                "semestre": "E"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "10769",
+            "10773"
+        ]
+    },
+    {
+        "codigo": "10329",
+        "nome": "DINÂMICA DOS OCEANOS",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 20,
+            "pratica": 20,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "OCEANOGRAFIA",
+                "semestre": "8"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "7634",
+            "6202",
+            "4820",
+            "5081",
+            "4814"
+        ]
+    },
+    {
+        "codigo": "9959",
+        "nome": "DIREITO DO PETRÓLEO, GÁS E RECURSOS RENOVÁVEIS",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 20,
+            "pratica": 0,
+            "extensao": 0,
+            "total": 20
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "E"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+        ]
+    },
+    {
+        "codigo": "10889",
+        "nome": "ECOLOGIA MICROBIANA MARINHA",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 32,
+            "pratica": 8,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar",
+                "semestre": "E"
+            }
+        ],
+        "observacoes": [
+            "Introdução à Biologia tbm ajuda, mas é obrigatória do primeiro termo então todos devem ter cursado"
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "10773"
+        ]
+    },
+    {
+        "codigo": "5011",
+        "nome": "EMPREENDEDORISMO",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 16,
+            "pratica": 24,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar",
+                "semestre": "E"
+            },
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "E"
+            },
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
+            },
+            {
+                "curso": "OCEANOGRAFIA",
+                "semestre": "5"
+            }
+        ],
+        "observacoes": [
+            "Não há necessidade de pré-requisito formal. Recomenda-se, contudo, que o estudante tenha cursado previamente ou esteja cursando UCs que ofereçam base sobre Ciências do Mar, sustentabilidade, sociedade, cultura, zona costeira e identificação de problemas socioambientais. Sugere-se como percurso recomendado: Princípios de Ciência e Tecnologia do Mar, Sociedade e Cultura, Sustentabilidade do Oceano e Meio Ambiente, Desenvolvimento na Zona Costeira e Planejamento Estratégico. Como UCs simultâneas, são especialmente úteis Metodologia Científica, Usos e Pressões em Sistemas Socioecológicos Marinhos, Gestão Costeira Integrada e Gestão de Negócios Portuários e Marítimos. A justificativa é que a UC Empreendedorismo exige capacidade de reconhecer problemas, propor soluções, trabalhar em equipe, comunicar ideias e transformar conhecimento técnico-científico em proposta de valor com responsabilidade socioambiental."
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "10770",
+            "9837",
+            "9842",
+            "6708",
+            "5087"
+        ]
+    },
+    {
+        "codigo": "10787",
+        "nome": "ENGENHARIA DA QUALIDADE DO AR",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 28,
+            "pratica": 12,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "7"
+            }
+        ],
+        "observacoes": [
+            "No IMar estão organizadas da seguinte forma: Ciências Atmosféricas - Fenômenos de tempo (escala temporal curta, minutos até poucos dias); Climatologia - Fenômenos climáticos (escala temporal longa, maior que várias semanas) e relação com fenômenos de tempo; Engenharia da Qualidade do Ar - Relação entre os fenômenos de diferentes escalas 
+e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há pré-requisito, a sugestão é cursar em semestres diferentes, primeiro Ciências Atmosféricas, depois Climatologia e, finalmente, Engenharia da Qualidade do Ar, pois pode melhorar o aproveitamento."
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "5546",
+            "5951"
+        ]
+    },
+    {
+        "codigo": "10803",
+        "nome": "ENGENHARIA DE RESERVATÓRIO DE PETRÓLEO",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 40,
+            "extensao": 0,
+            "total": 80
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "9"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "5522",
+            "6194",
+            "10780"
+        ]
+    },
+    {
+        "codigo": "10805",
+        "nome": "ENGENHARIA SUBMARINA",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 28,
+            "pratica": 12,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "10"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+        ]
+    },
+    {
+        "codigo": "10783",
+        "nome": "EQUAÇÕES DIFERENCIAIS I",
+        "area": "Exata",
+        "descricao": "aaa",
+        "carga_horaria": {
+            "teorica": 40,
+            "pratica": 0,
+            "extensao": 0,
+            "total": 40
+        },
+        "ofertas": [
+            {
+                "curso": "Bict-Mar",
+                "semestre": "E"
+            },
+            {
+                "curso": "ENGENHARIA DE PETRÓLEO",
+                "semestre": "4"
+            },
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "4"
+            },
+            {
+                "curso": "OCEANOGRAFIA",
+                "semestre": "4"
+            }
+        ],
+        "observacoes": [
+            "Pode ser cursada junto com FVV II, que também será ofertada em 2026/2."
+        ],
+        "palavras_chave": [
+            "BICT"
+        ],
+        "recomendacoes": [
+            "4820",
+            "6202",
+            "10780"
+        ]
     }
 ]
