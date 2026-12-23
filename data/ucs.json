@@ -58,7 +58,7 @@
     },
     {
         "codigo": "6469",
-        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
+        "nome": "APROVEITAMENTO DE RECURSO SOLARRRR",
         "area": "Exatas",
         "descricao": "ENGENHARIA DE PETRÓLEO (E), ENGENHARIA AMBIENTAL (E)",
         "carga_horaria": {
@@ -69,7 +69,10 @@
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO"
+                "curso": [
+                    "ENGENHARIA DE PETRÓLEO",
+                    "ENGENHARIA AMBIENTAL"
+                ],
             }
         ],
         "observacoes": [
