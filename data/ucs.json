@@ -1,7 +1,7 @@
 [
     {
         "codigo": "9950",
-        "nome": "ÁGUA E SAÚDE",
+        "nome": "ÁGUA E SAÚDEqqqq",
         "area": "Exata",
         "descricao": "aaa",
         "carga_horaria": {
@@ -22,8 +22,8 @@
             "BICT"
         ],
         "recomendacoes": [
-            "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA I",
-            "SISTEMAS DE ESGOTAMENTO SANITÁRIO E TRATAMENTO DE ÁGUA RESIDUÁRIA II"
+            "9940",
+            "9951"
         ]
     },
     {
@@ -49,11 +49,11 @@
             "BICT"
         ],
         "recomendacoes": [
-            "BIODIVERSIDADE MARINHA II",
-            "BIODIVERSIDADE MARINHA I",
-            "FUNCIONAMENTO DA VIDA II",
-            "FUNCIONAMENTO DA VIDA I",
-            "ICTIOLOGIA E BIODIVERSIDADE COSTEIRA"
+            "5946",
+            "5769",
+            "4822",
+            "4785",
+            "5297"
         ]
     },
     {
@@ -83,12 +83,12 @@
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
-            "FENÔMENOS ELETROMAGNÉTICOS",
-            "CONCEITOS DE SISTEMAS DE INFORMAÇÃO",
-            "FENÔMENOS TÉRMICOS",
-            "TERMODINÂMICA",
-            "CIÊNCIAS ATMOSFÉRICAS"
+            "10795",
+            "6132",
+            "4821",
+            "5526",
+            "10796",
+            "5546"
         ]
     },
     {
@@ -127,7 +127,6 @@
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -162,8 +161,8 @@
             "BICT"
         ],
         "recomendacoes": [
-            "QUÍMICA GERAL E INORGÂNICA",
-            "FENÔMENOS FÍSICO-QUÍMICOS"
+            "9836",
+            "5309"
         ]
     },
     {
@@ -198,7 +197,7 @@
             "BICT"
         ],
         "recomendacoes": [
-            "FUNDAMENTOS DA BIOLOGIA"
+            "10769"
         ]
     },
     {
@@ -228,9 +227,9 @@
             "BICT"
         ],
         "recomendacoes": [
-            "BIOGEOQUÍMICA AMBIENTAL",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "QUÍMICA ANALÍTICA GERAL"
+            "5964",
+            "9836",
+            "9846"
         ]
     },
     {
@@ -256,13 +255,13 @@
             "BICT"
         ],
         "recomendacoes": [
-            "OPERAÇÕES UNITÁRIAS",
-            "TERMODINÂMICA",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "FENÔMENOS FÍSICO-QUÍMICOS",
-            "FENÔMENOS TÉRMICOS",
-            "QUÍMICA GERAL EXPERIMENTAL",
-            "FENÔMENOS QUÍMICOS II"
+            "10798",
+            "10796",
+            "9836",
+            "5309",
+            "5526",
+            "10432",
+            "5939"
         ]
     },
     {
@@ -288,13 +287,13 @@
             "BICT"
         ],
         "recomendacoes": [
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II",
-            "FENÔMENOS FÍSICO-QUÍMICOS",
-            "FENÔMENOS TÉRMICOS",
-            "INTRODUÇÃO AOS PROCESSOS QUÍMICOS",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "QUÍMICA GERAL EXPERIMENTAL",
-            "FENÔMENOS FÍSICO-QUÍMICOS"
+            "10780",
+            "5309",
+            "5526",
+            "5543",
+            "9836",
+            "10432",
+            "5309"
         ]
     },
     {
@@ -333,7 +332,7 @@
             "BICT"
         ],
         "recomendacoes": [
-            "CIÊNCIAS ATMOSFÉRICAS"
+            "5546"
         ]
     },
     {
@@ -363,8 +362,8 @@
             "BICT"
         ],
         "recomendacoes": [
-            "FUNDAMENTOS DA BIOLOGIA",
-            "INTRODUÇÃO À BIOLOGIA MARINHA"
+            "10769",
+            "10773"
         ]
     },
     {
@@ -390,11 +389,11 @@
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO À DINÂMICA DOS OCEANOS",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FENÔMENOS DO CONTÍNUO",
-            "FENÔMENOS MECÂNICOS I"
+            "7634",
+            "6202",
+            "4820",
+            "5081",
+            "4814"
         ]
     },
     {
@@ -420,7 +419,6 @@
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -447,7 +445,7 @@
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO À BIOLOGIA MARINHA"
+            "10773"
         ]
     },
     {
@@ -486,11 +484,11 @@
             "BICT"
         ],
         "recomendacoes": [
-            "PRINCÍPIOS DE CIÊNCIAS DO MAR",
-            "SOCIEDADE E CULTURA",
-            "SUSTENTABILIDADE DO OCEANO",
-            "MEIO AMBIENTE E DESENVOLVIMENTO DA ZONA COSTEIRA",
-            "PLANEJAMENTO ESTRATÉGICO"
+            "10770",
+            "9837",
+            "9842",
+            "6708",
+            "5087"
         ]
     },
     {
@@ -518,8 +516,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "CIÊNCIAS ATMOSFÉRICAS",
-            "CLIMATOLOGIA"
+            "5546",
+            "5951"
         ]
     },
     {
@@ -545,9 +543,9 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "FENÔMENOS DO TRANSPORTE",
-            "MECÂNICA DOS FLUÍDOS",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II"
+            "5522",
+            "6194",
+            "10780"
         ]
     },
     {
@@ -573,7 +571,6 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -612,9 +609,9 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II"
+            "4820",
+            "6202",
+            "10780"
         ]
     },
     {
@@ -652,10 +649,10 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "FÍSICA GERAL",
-            "FENÔMENOS MECÂNICOS I",
-            "FENÔMENOS MECÂNICOS II",
-            "FUNÇÕES DE UMA VARIÁVEL"
+            "10771",
+            "4814",
+            "4960",
+            "4820"
         ]
     },
     {
@@ -689,14 +686,14 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "GEOMETRIA ANALÍTICA",
-            "FÍSICA GERAL",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "CÁLCULO BÁSICO A DISTÂNCIA",
-            "FENÔMENOS TÉRMICOS",
-            "FENÔMENOS DO CONTÍNUO",
-            "FENÔMENOS MECÂNICOS I",
-            "FENÔMENOS MECÂNICOS II"
+            "9931",
+            "10771",
+            "4820",
+            "6570",
+            "5526",
+            "5081",
+            "4814",
+            "4960"
         ]
     },
     {
@@ -735,12 +732,12 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "QUÍMICA GERAL E INORGÂNICA",
-            "PRINCÍPIOS DE QUÍMICA ORGÂNICA",
-            "QUÍMICA ANALÍTICA GERAL",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II",
-            "FENÔMENOS TÉRMICOS"
+            "9836",
+            "9841",
+            "9846",
+            "4820",
+            "10780",
+            "5526"
         ]
     },
     {
@@ -778,8 +775,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "FÍSICA GERAL",
-            "FUNÇÕES DE UMA VARIÁVEL"
+            "10771",
+            "4820"
         ]
     },
     {
@@ -817,9 +814,9 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "FENÔMENOS MECÂNICOS I",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FÍSICA GERAL"
+            "4814",
+            "4820",
+            "10771"
         ]
     },
     {
@@ -857,14 +854,13 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "FENÔMENOS DO CONTÍNUO",
-            "FENÔMENOS MECÂNICOS II",
-            "FENÔMENOS MECÂNICOS I",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "CÁLCULO BÁSICO A DISTÂNCIA",
-            "FÍSICA GERAL",
-            "teste"
+            "5081",
+            "4960",
+            "4814",
+            "9836",
+            "4820",
+            "6570",
+            "10771"
         ]
     },
     {
@@ -902,7 +898,6 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -928,8 +923,8 @@ e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há
             "BICT"
         ],
         "recomendacoes": [
-            "PERFURAÇÃO DE POÇOS I",
-            "MECÂNICA DOS FLUÍDOS"
+            "10797",
+            "6194"
         ]
     },
     {
@@ -969,7 +964,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -1008,8 +1002,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "BASES DA MATEMÁTICA E ESTATÍSTICA"
+            "4820",
+            "10768"
         ]
     },
     {
@@ -1043,9 +1037,9 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "BASES DA MATEMÁTICA E ESTATÍSTICA",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I"
+            "10768",
+            "4820",
+            "6202"
         ]
     },
     {
@@ -1072,11 +1066,11 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FÍSICA GERAL",
-            "GEOLOGIA GERAL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "EQUAÇÕES DIFERENCIAIS I",
-            "GEOFÍSICA GERAL E APLICAÇÕES ÀS CIÊNCIAS DO MAR"
+            "10771",
+            "5422",
+            "6202",
+            "10783",
+            "10156"
         ]
     },
     {
@@ -1103,11 +1097,11 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FÍSICA GERAL",
-            "GEOLOGIA GERAL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "EQUAÇÕES DIFERENCIAIS I",
-            "GEOFÍSICA GERAL E APLICAÇÕES ÀS CIÊNCIAS DO MAR"
+            "10771",
+            "5422",
+            "6202",
+            "10783",
+            "10156"
         ]
     },
     {
@@ -1138,10 +1132,10 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FÍSICA GERAL",
-            "GEOLOGIA GERAL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "EQUAÇÕES DIFERENCIAIS I"
+            "10771",
+            "5422",
+            "6202",
+            "10783"
         ]
     },
     {
@@ -1179,7 +1173,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "GEOLOGIA GERAL"
+            "5422"
         ]
     },
     {
@@ -1217,7 +1211,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "GEOLOGIA GERAL"
+            "5422"
         ]
     },
     {
@@ -1255,8 +1249,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "CARTOGRAFIA",
-            "INTRODUÇÃO A BANCO DE DADOS"
+            "5529",
+            "7965"
         ]
     },
     {
@@ -1286,7 +1280,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "MEIO AMBIENTE E DESENVOLVIMENTO DA ZONA COSTEIRA"
+            "6708"
         ]
     },
     {
@@ -1318,10 +1312,10 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "ECOLOGIA MARINHA",
-            "CONSERVAÇÃO DA VIDA E ECOLOGIA APLICADA",
-            "MEIO AMBIENTE E DESENVOLVIMENTO DA ZONA COSTEIRA",
-            "GESTÃO DE RECURSOS HÍDRICOS"
+            "10936",
+            "5527",
+            "6708",
+            "9948"
         ]
     },
     {
@@ -1351,8 +1345,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FENÔMENOS DO TRANSPORTE",
-            "MECÂNICA DOS FLUÍDOS"
+            "5522",
+            "6194"
         ]
     },
     {
@@ -1378,9 +1372,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "CIÊNCIAS ATMOSFÉRICAS",
-            "CLIMATOLOGIA",
-            "BIODIVERSIDADE MARINHA I"
+            "5546",
+            "5951"
         ]
     },
     {
@@ -1406,9 +1399,9 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "INFRAESTRUTURA PORTUÁRIA I",
-            "LICENCIAMENTO AMBIENTAL",
-            "LOGÍSTICA E OPERAÇÕES PORTUÁRIAS"
+            "9936",
+            "5534",
+            "6704"
         ]
     },
     {
@@ -1435,8 +1428,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "CIÊNCIAS ATMOSFÉRICAS",
-            "CLIMATOLOGIA"
+            "5546",
+            "5951"
         ]
     },
     {
@@ -1474,7 +1467,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -1512,8 +1504,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FUNDAMENTOS DA BIOLOGIA",
-            "INTRODUÇÃO À BIOLOGIA MARINHA"
+            "10769",
+            "10773"
         ]
     },
     {
@@ -1551,7 +1543,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "SISTEMAS DE INFORMAÇÃO"
+            "6147"
         ]
     },
     {
@@ -1589,14 +1581,14 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "BASES DA MATEMÁTICA E ESTATÍSTICA",
-            "CÁLCULO BÁSICO A DISTÂNCIA",
-            "EQUAÇÕES DIFERENCIAIS I",
-            "EQUAÇÕES DIFERENCIAIS II",
-            "EQUAÇÕES DIFERENCIAIS ORDINÁRIAS",
-            "FENÔMENOS DO TRANSPORTE",
-            "FENÔMENOS MECÂNICOS I",
-            "FENÔMENOS MECÂNICOS II"
+            "10768",
+            "6570",
+            "10783",
+            "10784",
+            "5945",
+            "5522",
+            "4814",
+            "4960"
         ]
     },
     {
@@ -1634,7 +1626,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO À LÓGICA DE PROGRAMAÇÃO"
+            "5941"
         ]
     },
     {
@@ -1673,14 +1665,14 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FENÔMENOS TÉRMICOS",
-            "FENÔMENOS FÍSICO-QUÍMICOS",
-            "QUÍMICA ANALÍTICA GERAL",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "QUÍMICA GERAL EXPERIMENTAL"
+            "10780",
+            "6202",
+            "4820",
+            "5526",
+            "5309",
+            "9846",
+            "9836",
+            "10432"
         ]
     },
     {
@@ -1719,8 +1711,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FENÔMENOS MECÂNICOS II",
-            "FENÔMENOS MECÂNICOS I"
+            "4960",
+            "4814"
         ]
     },
     {
@@ -1754,11 +1746,11 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "FENÔMENOS TÉRMICOS",
-            "FENÔMENOS ELETROMAGNÉTICOS",
-            "LABORATÓRIO DE FENÔMENOS DA FÍSICA I",
-            "FÍSICA GERAL",
-            "FUNÇÕES DE UMA VARIÁVEL"
+            "5526",
+            "6132",
+            "10781",
+            "10771",
+            "4820"
         ]
     },
     {
@@ -1784,8 +1776,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "QUÍMICA ANALÍTICA GERAL",
-            "PROCESSAMENTO PRIMÁRIO DE PETRÓLEO"
+            "9846",
+            "10806"
         ]
     },
     {
@@ -1823,10 +1815,10 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "BASES DA MATEMÁTICA E ESTATÍSTICA",
-            "INTRODUÇÃO À LÓGICA DE PROGRAMAÇÃO",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "EQUAÇÕES DIFERENCIAIS ORDINÁRIAS"
+            "10768",
+            "5941",
+            "4820",
+            "5945"
         ]
     },
     {
@@ -1852,13 +1844,13 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO À DINÂMICA DOS OCEANOS",
-            "FENÔMENOS DO CONTÍNUO",
-            "EQUAÇÕES DIFERENCIAIS I",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "FENÔMENOS MECÂNICOS I",
-            "FUNÇÕES DE UMA VARIÁVEL",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I"
+            "7634",
+            "5081",
+            "10783",
+            "6202",
+            "4814",
+            "4820",
+            "6202"
         ]
     },
     {
@@ -1884,13 +1876,13 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "TERMODINÂMICA",
-            "INTRODUÇÃO AOS PROCESSOS QUÍMICOS",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "QUÍMICA GERAL EXPERIMENTAL",
-            "FENÔMENOS FÍSICO-QUÍMICOS",
-            "FENÔMENOS TÉRMICOS",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II"
+            "10796",
+            "5543",
+            "9836",
+            "10432",
+            "5309",
+            "5526",
+            "10780"
         ]
     },
     {
@@ -1916,7 +1908,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -1955,9 +1946,9 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "GESTÃO DE NEGÓCIOS PORTUÁRIOS E MARÍTIMOS",
-            "GESTÃO COSTEIRA INTEGRADA",
-            "METODOLOGIA CIENTÍFICA"
+            "4819",
+            "5541",
+            "9845"
         ]
     },
     {
@@ -1996,9 +1987,9 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO À BIOLOGIA MARINHA",
-            "ECOLOGIA MARINHA",
-            "QUÍMICA GERAL E INORGÂNICA"
+            "10773",
+            "10936",
+            "9836"
         ]
     },
     {
@@ -2036,7 +2027,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "GEOLOGIA GERAL"
+            "5422"
         ]
     },
     {
@@ -2074,7 +2065,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "QUÍMICA GERAL E INORGÂNICA"
+            "9836"
         ]
     },
     {
@@ -2112,7 +2103,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "BASES DA MATEMÁTICA E ESTATÍSTICA"
+            "10768"
         ]
     },
     {
@@ -2138,7 +2129,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -2164,7 +2154,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -2190,7 +2179,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "METODOLOGIA CIENTÍFICA"
+            "9845"
         ]
     },
     {
@@ -2229,11 +2218,11 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "QUÍMICA GERAL E INORGÂNICA",
-            "PRINCÍPIOS DE QUÍMICA ORGÂNICA",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS II",
-            "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
-            "FUNÇÕES DE UMA VARIÁVEL"
+            "9836",
+            "9841",
+            "10780",
+            "6202",
+            "4820"
         ]
     },
     {
@@ -2259,12 +2248,12 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "QUÍMICA ANALÍTICA GERAL",
-            "QUÍMICA ANALÍTICA GERAL",
-            "QUÍMICA GERAL E INORGÂNICA",
-            "FENÔMENOS FÍSICO-QUÍMICOS",
-            "TERMODINÂMICA",
-            "OPERAÇÕES UNITÁRIAS"
+            "9846",
+            "9846",
+            "9836",
+            "5309",
+            "10796",
+            "10798"
         ]
     },
     {
@@ -2290,10 +2279,10 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "ENGENHARIA DE RESERVATÓRIO DE PETRÓLEO",
-            "PROPRIEDADES DE ROCHAS E PERFILAGEM DE POÇOS",
-            "TÉCNICAS DE ANÁLISE DE BACIAS SEDIMENTARES",
-            "GEOLOGIA DO PETRÓLEO"
+            "10803",
+            "10804",
+            "9560",
+            "9561"
         ]
     },
     {
@@ -2319,12 +2308,12 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "INTRODUÇÃO À BIOLOGIA MARINHA",
-            "ECOSSISTEMAS MARINHOS",
-            "ECOLOGIA EVOLUTIVA DE ALGAS MARINHAS",
-            "ECOLOGIA MICROBIANA MARINHA",
-            "INTRODUÇÃO À OCEANOGRAFIA",
-            "FUNDAMENTOS DO AMBIENTE MARINHO"
+            "10773",
+            "9844",
+            "10894",
+            "10889",
+            "5940",
+            "10772"
         ]
     },
     {
@@ -2362,7 +2351,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -2392,7 +2380,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -2430,7 +2417,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PRINCÍPIOS DE CIÊNCIAS DO MAR"
+            "10770"
         ]
     },
     {
@@ -2457,7 +2444,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PTCC BICTMAR"
+            "10774"
         ]
     },
     {
@@ -2483,8 +2470,8 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "METODOLOGIA CIENTÍFICA",
-            "PROJETO INTEGRADOR DO TCC DA EAP"
+            "9845",
+            "10788"
         ]
     },
     {
@@ -2511,7 +2498,7 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "TCC I BICTMAR"
+            "10775"
         ]
     },
     {
@@ -2549,7 +2536,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -2587,7 +2573,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     },
     {
@@ -2625,9 +2610,9 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "MEIO AMBIENTE E DESENVOLVIMENTO DA ZONA COSTEIRA",
-            "SUSTENTABILIDADE DO OCEANO",
-            "SOCIEDADE, ECONOMIA E AMBIENTE"
+            "6708",
+            "9842",
+            "6885"
         ]
     },
     {
@@ -2665,7 +2650,6 @@ Evite fazer as outras UC's antes desta."
             "BICT"
         ],
         "recomendacoes": [
-            "PODE SER CURSADA EM QUALQUER TERMO"
         ]
     }
 ]
