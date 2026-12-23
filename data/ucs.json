@@ -1,4 +1,4 @@
-[
+﻿[
     {
         "codigo": "9950",
         "nome": "ÁGUA E SAÚDE",
@@ -29,7 +29,7 @@
         "codigo": "10553",
         "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 60,
@@ -54,7 +54,7 @@
         "codigo": "5953",
         "nome": "ANÁLISE DE IMPACTO E MONITORAMENTO AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -91,7 +91,7 @@
         "codigo": "5653",
         "nome": "ANÁLISE INSTITUCIONAL",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 30,
@@ -145,7 +145,7 @@
         "codigo": "6466",
         "nome": "APROVEITAMENTO DE RECURSO EÓLICO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -208,7 +208,7 @@
         "codigo": "10319",
         "nome": "ASPECTOS SOCIOAMBIENTAIS EM OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -233,7 +233,7 @@
         "codigo": "9952",
         "nome": "ATIVIDADES COMPLEMENTARES",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 120,
@@ -262,7 +262,7 @@
         "codigo": "10779",
         "nome": "ATIVIDADES COMPLEMENTARES BICTMAR",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 100,
             "pratica": 0,
@@ -287,7 +287,7 @@
         "codigo": "10336",
         "nome": "ATIVIDADES COMPLEMENTARES PARA OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 250,
@@ -312,7 +312,7 @@
         "codigo": "10794",
         "nome": "AUTOMAÇÃO E CONTROLE DE PROCESSOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -337,7 +337,7 @@
         "codigo": "10801",
         "nome": "AVALIAÇÃO DE FORMAÇÕES E TESTES DE POÇOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -362,7 +362,7 @@
         "codigo": "6951",
         "nome": "AVALIAÇÃO DO CICLO DE VIDA",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 36,
             "pratica": 4,
@@ -387,7 +387,7 @@
         "codigo": "7348",
         "nome": "AVALIAÇÃO ECONÔMICA DE PROJETOS DE ÓLEO E GÁS",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -450,7 +450,7 @@
         "codigo": "9838",
         "nome": "BASES DO PENSAMENTO CIENTÍFICO E TECNOLÓGICO",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -479,7 +479,7 @@
         "codigo": "5769",
         "nome": "BIODIVERSIDADE MARINHA I",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -508,7 +508,7 @@
         "codigo": "5946",
         "nome": "BIODIVERSIDADE MARINHA II",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -537,7 +537,7 @@
         "codigo": "6465",
         "nome": "BIOENERGIA E COMBUSTÍVEIS ALTERNATIVOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -562,7 +562,7 @@
         "codigo": "5086",
         "nome": "BIOÉTICA APLICADA ÀS CIÊNCIAS DO MAR",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 16,
             "pratica": 24,
@@ -630,7 +630,7 @@
         "codigo": "10326",
         "nome": "BIOGEOQUÍMICA MARINHA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -655,7 +655,7 @@
         "codigo": "10892",
         "nome": "BIOINVASÃO EM AMBIENTES COSTEIROS E MARINHO",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -680,7 +680,7 @@
         "codigo": "10891",
         "nome": "BIOLOGIA E CONSERVAÇÃO DE VERTEBRADOS MARINHOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -705,7 +705,7 @@
         "codigo": "10890",
         "nome": "BIOLOGIA E EVOLUÇÃO DOS INVERTEBRADOS MARINHOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -764,7 +764,7 @@
         "codigo": "7967",
         "nome": "BIOLOGIA PESQUEIRA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 80,
             "pratica": 0,
@@ -793,7 +793,7 @@
         "codigo": "5948",
         "nome": "BIOMARCADORES DE POLUIÇÃO MARINHA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -830,7 +830,7 @@
         "codigo": "5535",
         "nome": "BIOPROSPECÇÃO",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -867,7 +867,7 @@
         "codigo": "5540",
         "nome": "BIOQUÍMICA E MICROBIOLOGIA APLICADA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -904,7 +904,7 @@
         "codigo": "10434",
         "nome": "BIOTECNOLOGIA AMBIENTAL",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -929,7 +929,7 @@
         "codigo": "10661",
         "nome": "BIOTECNOLOGIA DE MICROALGAS MARINHAS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -954,7 +954,7 @@
         "codigo": "5968",
         "nome": "BIOTECNOLOGIA MARINHA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -991,7 +991,7 @@
         "codigo": "6570",
         "nome": "CÁLCULO BÁSICO A DISTÂNCIA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 0,
@@ -1018,7 +1018,7 @@
         "codigo": "10808",
         "nome": "CARACTERIZAÇÃO DE COMBUSTÍVEIS E DERIVADOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1074,7 +1074,7 @@
         "codigo": "5529",
         "nome": "CARTOGRAFIA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1111,7 +1111,7 @@
         "codigo": "5427",
         "nome": "CASOS MOTIVADORES",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 40,
@@ -1146,7 +1146,7 @@
         "codigo": "6136",
         "nome": "CASOS MOTIVADORES EM CIÊNCIAS DO MAR",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 40,
@@ -1206,7 +1206,7 @@
         "codigo": "5546",
         "nome": "CIÊNCIAS ATMOSFÉRICAS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1239,7 +1239,7 @@
         "codigo": "6917",
         "nome": "CIÊNCIAS DA PESCA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 20,
@@ -1270,7 +1270,7 @@
         "codigo": "6961",
         "nome": "CINÉTICA E MODELAGEM DE REATORES PETROQUÍMICOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 20,
@@ -1364,7 +1364,7 @@
         "codigo": "10802",
         "nome": "COMPORTAMENTO ESTRUTUTAL HIDRODINÂMICO EM SISTEMAS MARÍTIMOS DE PRODUÇÃO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1389,7 +1389,7 @@
         "codigo": "6745",
         "nome": "COMUNICAÇÃO CIENTÍFICA",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 12,
             "pratica": 28,
@@ -1414,7 +1414,7 @@
         "codigo": "10893",
         "nome": "COMUNICAÇÃO DA CIÊNCIA E REDAÇÃO CIENTÍFICA",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 30,
@@ -1439,7 +1439,7 @@
         "codigo": "4821",
         "nome": "CONCEITOS DE SISTEMAS DE INFORMAÇÃO",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1468,7 +1468,7 @@
         "codigo": "9843",
         "nome": "CONSERVAÇÃO DA VIDA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -1497,7 +1497,7 @@
         "codigo": "5527",
         "nome": "CONSERVAÇÃO DA VIDA E ECOLOGIA APLICADA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1526,7 +1526,7 @@
         "codigo": "5523",
         "nome": "CONSERVAÇÃO DE MASSA E ENERGIA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1551,7 +1551,7 @@
         "codigo": "6690",
         "nome": "CONSERVAÇÃO GENÉTICA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 16,
             "pratica": 24,
@@ -1580,7 +1580,7 @@
         "codigo": "7960",
         "nome": "CONTROLE DE ESPÉCIES INVASORAS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1606,7 +1606,7 @@
         "codigo": "9564",
         "nome": "CORROSÃO E INCRUSTAÇÕES NA INDÚSTRIA DO PETRÓLEO E GÁS NATURAL",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -1661,7 +1661,7 @@
         "codigo": "8438",
         "nome": "CULTIVO E APLICAÇÃO DE MICROALGAS MARINHAS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -1690,7 +1690,7 @@
         "codigo": "6881",
         "nome": "DELINEAMENTO EXPERIMENTAL E ANÁLISE DE DADOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 20,
@@ -1719,7 +1719,7 @@
         "codigo": "10888",
         "nome": "DELINEAMENTO, ANÁLISE E INTERPRETAÇÃO DE DADOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -1744,7 +1744,7 @@
         "codigo": "6146",
         "nome": "DESENHO TÉCNICO E INTRODUÇÃO À CAD",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -1785,7 +1785,7 @@
         "codigo": "6692",
         "nome": "DIMENSÕES PSICOSSOCIAIS DO TRABALHO OFF-SHORE",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1876,7 +1876,7 @@
         "codigo": "7962",
         "nome": "DRENAGEM E CONTROLE DE ENCHENTES",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -1901,7 +1901,7 @@
         "codigo": "10894",
         "nome": "ECOLOGIA EVOLUTIVA DE ALGAS MARINHAS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -1926,7 +1926,7 @@
         "codigo": "10936",
         "nome": "ECOLOGIA MARINHA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 34,
             "pratica": 6,
@@ -1977,7 +1977,7 @@
         "codigo": "9844",
         "nome": "ECOSSISTEMAS MARINHOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -2006,7 +2006,7 @@
         "codigo": "5012",
         "nome": "EDUCAÇÃO AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2043,7 +2043,7 @@
         "codigo": "5544",
         "nome": "ELETROTÉCNICA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2084,7 +2084,7 @@
         "codigo": "10800",
         "nome": "ELEVAÇÃO E ESCOAMENTO DE PETRÓLEO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2151,7 +2151,7 @@
         "codigo": "5954",
         "nome": "ENERGIA E MEIO AMBIENTE",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2189,7 +2189,7 @@
         "codigo": "7343",
         "nome": "ENGENHARIA DA CONSERVAÇÃO DE SOLO E ÁGUA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2242,7 +2242,7 @@
         "codigo": "7347",
         "nome": "ENGENHARIA DE GÁS NATURAL",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2294,7 +2294,7 @@
         "codigo": "5967",
         "nome": "ENGENHARIA DO TRANSPORTE",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2398,7 +2398,7 @@
         "codigo": "10784",
         "nome": "EQUAÇÕES DIFERENCIAIS II",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2431,7 +2431,7 @@
         "codigo": "5945",
         "nome": "EQUAÇÕES DIFERENCIAIS ORDINÁRIAS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2456,7 +2456,7 @@
         "codigo": "9954",
         "nome": "ESGOTAMENTO SANITÁRIO E SAÚDE",
         "area": "Saúde",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -2481,7 +2481,7 @@
         "codigo": "7344",
         "nome": "ESTÁGIO SUPERVISIONADO",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 160,
@@ -2506,7 +2506,7 @@
         "codigo": "10789",
         "nome": "ESTÁGIO SUPERVISIONADO DA ENGENHARIA AMBIENTAL PORTUÁRIA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 160,
@@ -2531,7 +2531,7 @@
         "codigo": "5949",
         "nome": "ESTÁTICA DOS SÓLIDOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 36,
             "pratica": 4,
@@ -2564,7 +2564,7 @@
         "codigo": "7615",
         "nome": "ESTUDOS CONTEMPORÂNEOS DA CULTURA",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -2589,7 +2589,7 @@
         "codigo": "9549",
         "nome": "ÉTICA E POLÍTICAS PÚBLICAS",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2622,7 +2622,7 @@
         "codigo": "9567",
         "nome": "EXTENSÃO EM ENGENHARIA DE PETRÓLEO E RECURSOS RENOVÁVEIS I",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 150,
@@ -2650,7 +2650,7 @@
         "codigo": "9569",
         "nome": "EXTENSÃO EM ENGENHARIA DE PETRÓLEO E RECURSOS RENOVÁVEIS II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 150,
@@ -2719,7 +2719,7 @@
         "codigo": "5522",
         "nome": "FENÔMENOS DO TRANSPORTE",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -2921,7 +2921,7 @@
         "codigo": "6195",
         "nome": "FENÔMENOS ÓPTICOS E FÍSICA MODERNA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -2952,7 +2952,7 @@
         "codigo": "5939",
         "nome": "FENÔMENOS QUÍMICOS II",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -3020,7 +3020,7 @@
         "codigo": "5528",
         "nome": "FERRAMENTAS DE ANÁLISE DE DADOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 40,
@@ -3045,7 +3045,7 @@
         "codigo": "6135",
         "nome": "FERRAMENTAS DE ANÁLISE DE DADOS I",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 40,
@@ -3134,7 +3134,7 @@
         "codigo": "4785",
         "nome": "FUNCIONAMENTO DA VIDA I",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -3159,7 +3159,7 @@
         "codigo": "4822",
         "nome": "FUNCIONAMENTO DA VIDA II",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 50,
             "pratica": 10,
@@ -3188,7 +3188,7 @@
         "codigo": "6138",
         "nome": "FUNCIONAMENTO DOS ECOSSISTEMAS MARINHOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -3336,7 +3336,7 @@
         "codigo": "10769",
         "nome": "FUNDAMENTOS DA BIOLOGIA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 64,
             "pratica": 16,
@@ -3369,7 +3369,7 @@
         "codigo": "6154",
         "nome": "FUNDAMENTOS DE CIÊNCIA E ENGENHARIA DE MATERIAIS I",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -3406,7 +3406,7 @@
         "codigo": "5564",
         "nome": "FUNDAMENTOS DE CIÊNCIA E ENGENHARIA DOS MATERIAIS II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -3443,7 +3443,7 @@
         "codigo": "5538",
         "nome": "FUNDAMENTOS DE ECOLOGIA DE AMBIENTES AQUÁTICOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -3476,7 +3476,7 @@
         "codigo": "5286",
         "nome": "FUNDAMENTOS DE ECOTOXICOLOGIA MARINHA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -3513,7 +3513,7 @@
         "codigo": "10772",
         "nome": "FUNDAMENTOS DO AMBIENTE MARINHO",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -3546,7 +3546,7 @@
         "codigo": "9454",
         "nome": "GARANTIA DE ESCOAMENTO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -3575,7 +3575,7 @@
         "codigo": "5545",
         "nome": "GENÉTICA APLICADA AOS RECURSOS PESQUEIROS MARINHOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 24,
             "pratica": 16,
@@ -3697,7 +3697,7 @@
         "codigo": "9561",
         "nome": "GEOLOGIA DO PETRÓLEO",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -3763,7 +3763,7 @@
         "codigo": "5422",
         "nome": "GEOLOGIA GERAL",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 36,
             "pratica": 4,
@@ -3837,7 +3837,7 @@
         "codigo": "9931",
         "nome": "GEOMETRIA ANALÍTICA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -3866,7 +3866,7 @@
         "codigo": "7954",
         "nome": "GEOPOLÍTICA DO PETRÓLEO",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 0,
@@ -3892,7 +3892,7 @@
         "codigo": "10790",
         "nome": "GEOPOLÍTICA DOS RECURSOS ENERGÉTICOS",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -3963,7 +3963,7 @@
         "codigo": "9933",
         "nome": "GEOTECNIA AMBIENTAL",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -3988,7 +3988,7 @@
         "codigo": "9927",
         "nome": "GESTÃO AMBIENTAL EMPRESARIAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -4013,7 +4013,7 @@
         "codigo": "9943",
         "nome": "GESTÃO AMBIENTAL PORTUÁRIA",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -4071,7 +4071,7 @@
         "codigo": "4819",
         "nome": "GESTÃO DE NEGÓCIOS PORTUÁRIOS E MARÍTIMOS",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -4108,7 +4108,7 @@
         "codigo": "4961",
         "nome": "GESTÃO DE NEGÓCIOS PORTUÁRIOS E MARÍTIMOS II",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -4137,7 +4137,7 @@
         "codigo": "9948",
         "nome": "GESTÃO DE RECURSOS HÍDRICOS",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 24,
             "pratica": 16,
@@ -4165,7 +4165,7 @@
         "codigo": "9935",
         "nome": "GESTÃO E GERENCIAMENTO DE RESÍDUOS SÓLIDOS",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -4223,7 +4223,7 @@
         "codigo": "6746",
         "nome": "GRAVIMETRIA E SISMOLOGIA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -4305,7 +4305,7 @@
         "codigo": "5297",
         "nome": "ICTIOLOGIA E BIODIVERSIDADE COSTEIRA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -4338,7 +4338,7 @@
         "codigo": "9939",
         "nome": "IMPACTO PORTUÁRIO NA BAIXADA SANTISTA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -4369,7 +4369,7 @@
         "codigo": "6463",
         "nome": "IMPACTOS AMBIENTAIS NA INDÚSTRIA DO PETRÓLEO",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -4429,7 +4429,7 @@
         "codigo": "9944",
         "nome": "INFRAESTRUTURA PORTUÁRIA II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -4454,7 +4454,7 @@
         "codigo": "5532",
         "nome": "INGLÊS INSTRUMENTAL",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -4488,7 +4488,7 @@
         "codigo": "5085",
         "nome": "INSTALAÇÕES ELÉTRICAS INDUSTRIAIS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -4652,7 +4652,7 @@
         "codigo": "10773",
         "nome": "INTRODUÇÃO À BIOLOGIA MARINHA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 68,
             "pratica": 12,
@@ -4692,7 +4692,7 @@
         "codigo": "10431",
         "nome": "INTRODUÇÃO À BIOLOGIA PESQUEIRA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -4765,7 +4765,7 @@
         "codigo": "6157",
         "nome": "INTRODUÇÃO À ENGENHARIA AMBIENTAL",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -4798,7 +4798,7 @@
         "codigo": "5970",
         "nome": "INTRODUÇÃO À ENGENHARIA DE PESCA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -4823,7 +4823,7 @@
         "codigo": "5301",
         "nome": "INTRODUÇÃO À ENGENHARIA DE PETRÓLEO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -4856,7 +4856,7 @@
         "codigo": "6134",
         "nome": "INTRODUÇÃO À ENGENHARIA DE PETRÓLEO E RECURSOS RENOVÁVEIS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 0,
@@ -4889,7 +4889,7 @@
         "codigo": "6172",
         "nome": "INTRODUÇÃO À GEOLOGIA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 0,
@@ -4918,7 +4918,7 @@
         "codigo": "10549",
         "nome": "INTRODUÇÃO À GESTÃO PESQUEIRA",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -4943,7 +4943,7 @@
         "codigo": "8156",
         "nome": "INTRODUÇÃO À INTERPRETAÇÃO DE DADOS SÍSMICOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 10,
             "pratica": 30,
@@ -4968,7 +4968,7 @@
         "codigo": "5941",
         "nome": "INTRODUÇÃO À LÓGICA DE PROGRAMAÇÃO",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5042,7 +5042,7 @@
         "codigo": "5940",
         "nome": "INTRODUÇÃO À OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5079,7 +5079,7 @@
         "codigo": "5547",
         "nome": "INTRODUÇÃO À RESISTÊNCIA DOS MATERIAIS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -5108,7 +5108,7 @@
         "codigo": "5013",
         "nome": "INTRODUÇÃO AOS ECOSSISTEMAS COSTEIROS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -5148,7 +5148,7 @@
         "codigo": "6171",
         "nome": "INTRODUÇÃO AOS ECOSSISTEMAS MARINHOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -5226,7 +5226,7 @@
         "codigo": "10795",
         "nome": "INTRODUÇÃO AOS RECURSOS RENOVÁVEIS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5251,7 +5251,7 @@
         "codigo": "5287",
         "nome": "INTRODUÇÃO AOS SISTEMAS OCEÂNICOS",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5281,7 +5281,7 @@
         "codigo": "10552",
         "nome": "ISÓTOPOS ESTÁVEIS E RADIOATIVOS EM OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -5386,7 +5386,7 @@
         "codigo": "6145",
         "nome": "LABORATÓRIO DE FENÔMENOS FÍSICO-QUÍMICOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 20,
@@ -5411,7 +5411,7 @@
         "codigo": "5943",
         "nome": "LABORATÓRIO DE FENÔMENOS QUÍMICOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 20,
@@ -5436,7 +5436,7 @@
         "codigo": "5534",
         "nome": "LICENCIAMENTO AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -5473,7 +5473,7 @@
         "codigo": "5952",
         "nome": "LIMNOLOGIA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -5502,7 +5502,7 @@
         "codigo": "6704",
         "nome": "LOGÍSTICA E OPERAÇÕES PORTUÁRIAS",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -5527,7 +5527,7 @@
         "codigo": "5969",
         "nome": "LOGÍSTICA E SISTEMAS INTELIGENTES DE TRANSPORTE ITS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5564,7 +5564,7 @@
         "codigo": "6227",
         "nome": "LOGÍSTICA NA COMERCIALIZAÇÃO DE PETRÓLEO",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -5593,7 +5593,7 @@
         "codigo": "6916",
         "nome": "MANEJO E GESTÃO DE RECURSOS PESQUEIROS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -5618,7 +5618,7 @@
         "codigo": "8437",
         "nome": "MAPEAMENTO DE ÁGUAS TERRITORIAIS",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -5643,7 +5643,7 @@
         "codigo": "7490",
         "nome": "MATEMÁTICA FINANCEIRA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -5676,7 +5676,7 @@
         "codigo": "10785",
         "nome": "MECÂNICA APLICADA E DOS SÓLIDOS I",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -5709,7 +5709,7 @@
         "codigo": "10786",
         "nome": "MECÂNICA APLICADA E DOS SÓLIDOS II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -5742,7 +5742,7 @@
         "codigo": "6194",
         "nome": "MECÂNICA DOS FLUÍDOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -5775,7 +5775,7 @@
         "codigo": "6708",
         "nome": "MEIO AMBIENTE E DESENVOLVIMENTO DA ZONA COSTEIRA",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5812,7 +5812,7 @@
         "codigo": "9845",
         "nome": "METODOLOGIA CIENTÍFICA",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -5849,7 +5849,7 @@
         "codigo": "4788",
         "nome": "METODOLOGIA CIENTÍFICA E TECNOLÓGICA I",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -5878,7 +5878,7 @@
         "codigo": "4962",
         "nome": "METODOLOGIA CIENTÍFICA E TECNOLÓGICA II",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -5907,7 +5907,7 @@
         "codigo": "5148",
         "nome": "METODOLOGIA CIENTÍFICA E TECNOLÓGICA III",
         "area": "Interdisciplinar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -5932,7 +5932,7 @@
         "codigo": "6883",
         "nome": "MÉTODOS DE AMOSTRAGEM E ANÁLISE EM OCEANOGRAFIA BIOLÓGICA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -5969,7 +5969,7 @@
         "codigo": "5298",
         "nome": "MÉTODOS DE AMOSTRAGEM E DELINEAMENTO EXPERIMENTAL",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -5998,7 +5998,7 @@
         "codigo": "8993",
         "nome": "MÉTODOS DE AMOSTRAGEM EM CIÊNCIAS DO MAR",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 8,
             "pratica": 32,
@@ -6031,7 +6031,7 @@
         "codigo": "8076",
         "nome": "MÉTODOS DE ELEVAÇÃO ARTIFICIAL DO PETRÓLEO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6056,7 +6056,7 @@
         "codigo": "6391",
         "nome": "MÉTODOS EM LICENCIAMENTO AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -6086,7 +6086,7 @@
         "codigo": "6269",
         "nome": "MÉTODOS NUMÉRICOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -6147,7 +6147,7 @@
         "codigo": "6954",
         "nome": "MODELAGEM AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -6212,7 +6212,7 @@
         "codigo": "7633",
         "nome": "MODELOS ESTATÍSTICOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6245,7 +6245,7 @@
         "codigo": "7346",
         "nome": "NOÇÕES DE SEGURANÇA DO TRABALHO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6274,7 +6274,7 @@
         "codigo": "10963",
         "nome": "OCEANOGRAFIA FÍSICA COSTEIRA E ESTUARINA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6299,7 +6299,7 @@
         "codigo": "5965",
         "nome": "OCEANOGRAFIA FÍSICA E QUÍMICA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6324,7 +6324,7 @@
         "codigo": "10327",
         "nome": "OCEANOGRAFIA GEOLÓGICA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -6349,7 +6349,7 @@
         "codigo": "10317",
         "nome": "OCEANOGRAFIA INSTRUMENTAL",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 60,
@@ -6380,7 +6380,7 @@
         "codigo": "10320",
         "nome": "OCEANOGRAFIA QUÍMICA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 40,
@@ -6473,7 +6473,7 @@
         "codigo": "6464",
         "nome": "OPERAÇÕES UNITÁRIAS II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6498,7 +6498,7 @@
         "codigo": "5302",
         "nome": "ORGANIZAÇÃO DA VIDA",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -6531,7 +6531,7 @@
         "codigo": "9726",
         "nome": "PALEONTOLOGIA GERAL",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -6593,7 +6593,7 @@
         "codigo": "10799",
         "nome": "PERFURAÇÃO DE POÇOS II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -6618,7 +6618,7 @@
         "codigo": "9455",
         "nome": "PERFURAÇÃO DIRECIONAL",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -6643,7 +6643,7 @@
         "codigo": "10534",
         "nome": "PERÍCIA E AUDITORIA AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -6672,7 +6672,7 @@
         "codigo": "9568",
         "nome": "PETROQUÍMICA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -6699,7 +6699,7 @@
         "codigo": "7964",
         "nome": "PLANEJAMENTO E GESTÃO URBANA E AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -6772,7 +6772,7 @@
         "codigo": "9958",
         "nome": "POLÍTICAS PÚBLICAS NA ENGENHARIA AMBIENTAL",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -6837,7 +6837,7 @@
         "codigo": "10332",
         "nome": "PRÁTICAS INTERDISCIPLINARES EM OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 120,
@@ -6862,7 +6862,7 @@
         "codigo": "10770",
         "nome": "PRINCÍPIOS DE CIÊNCIAS DO MAR",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -7035,7 +7035,7 @@
         "codigo": "7961",
         "nome": "PRODUÇÃO E APLICAÇÃO DE BIOGÁS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -7085,7 +7085,7 @@
         "codigo": "10788",
         "nome": "PROJETO INTEGRADOR DO TCC DA EAP",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -7110,7 +7110,7 @@
         "codigo": "10807",
         "nome": "PROJETO TCC PARA ENGENHARIAS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -7135,7 +7135,7 @@
         "codigo": "10131",
         "nome": "PROJETOS DE PROCESSOS QUÍMICOS E PETROQUÍMICOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -7160,7 +7160,7 @@
         "codigo": "10334",
         "nome": "PROJETOS EM CULTURA OCEÂNICA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 100,
@@ -7185,7 +7185,7 @@
         "codigo": "10804",
         "nome": "PROPRIEDADES DE ROCHAS E PERFILAGEM DE POÇOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -7239,7 +7239,7 @@
         "codigo": "6477",
         "nome": "QUÍMICA AMBIENTAL",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7310,7 +7310,7 @@
         "codigo": "9836",
         "nome": "QUÍMICA GERAL E INORGÂNICA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -7347,7 +7347,7 @@
         "codigo": "10432",
         "nome": "QUÍMICA GERAL EXPERIMENTAL",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -7384,7 +7384,7 @@
         "codigo": "6952",
         "nome": "RECUPERAÇÃO DE ÁREAS DEGRADADAS",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7409,7 +7409,7 @@
         "codigo": "7351",
         "nome": "RECURSO HIDRÁULICO E DAS MARÉS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -7443,7 +7443,7 @@
         "codigo": "5536",
         "nome": "REDAÇÃO CIENTÍFICA",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 12,
             "pratica": 28,
@@ -7510,7 +7510,7 @@
         "codigo": "8145",
         "nome": "REGULARIZAÇÃO FUNDIÁRIA NO SUPORTE A PROJETOS AMBIENTAIS",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -7535,7 +7535,7 @@
         "codigo": "6700",
         "nome": "REMEDIAÇÃO DE ÁREAS CONTAMINADAS",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7560,7 +7560,7 @@
         "codigo": "7953",
         "nome": "RESERVATÓRIOS NÃO CONVENCIONAIS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 0,
@@ -7585,7 +7585,7 @@
         "codigo": "9945",
         "nome": "RESÍDUOS SÓLIDOS E SAÚDE",
         "area": "Saúde",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -7610,7 +7610,7 @@
         "codigo": "8436",
         "nome": "RESTAURAÇÃO E ESTIMULAÇÃO DE POÇOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -7635,7 +7635,7 @@
         "codigo": "7955",
         "nome": "REVESTIMENTO E CIMENTAÇÃO DE POÇOS DE PETRÓLEO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -7660,7 +7660,7 @@
         "codigo": "10551",
         "nome": "SANEAMENTO E OCEANO",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7685,7 +7685,7 @@
         "codigo": "5956",
         "nome": "SAÚDE, SANEAMENTO E MEIO AMBIENTE",
         "area": "Saúde",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -7722,7 +7722,7 @@
         "codigo": "10318",
         "nome": "SEDIMENTOLOGIA MARINHA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 30,
@@ -7750,7 +7750,7 @@
         "codigo": "6691",
         "nome": "SENSORIAMENTO REMOTO",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7815,7 +7815,7 @@
         "codigo": "5542",
         "nome": "SISTEMA DE INFORMAÇÃO GEOGRÁFICA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -7844,7 +7844,7 @@
         "codigo": "5299",
         "nome": "SISTEMA DE TRATAMENTO DE EFLUENTES",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7881,7 +7881,7 @@
         "codigo": "10321",
         "nome": "SISTEMAS BÊNTICOS",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -7906,7 +7906,7 @@
         "codigo": "9940",
         "nome": "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA I",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -7931,7 +7931,7 @@
         "codigo": "9946",
         "nome": "SISTEMAS DE ABASTECIMENTO E DE TRATAMENTO DE ÁGUA II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 24,
             "pratica": 16,
@@ -7956,7 +7956,7 @@
         "codigo": "9947",
         "nome": "SISTEMAS DE ESGOTAMENTO SANITÁRIO E TRATAMENTO DE ÁGUA RESIDUÁRIA I",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -7981,7 +7981,7 @@
         "codigo": "9951",
         "nome": "SISTEMAS DE ESGOTAMENTO SANITÁRIO E TRATAMENTO DE ÁGUA RESIDUÁRIA II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 24,
             "pratica": 16,
@@ -8006,7 +8006,7 @@
         "codigo": "5023",
         "nome": "SISTEMAS DE GEORREFERENCIAMENTO",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 24,
             "pratica": 16,
@@ -8040,7 +8040,7 @@
         "codigo": "6147",
         "nome": "SISTEMAS DE INFORMAÇÃO",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -8107,7 +8107,7 @@
         "codigo": "10328",
         "nome": "SISTEMAS PELÁGICOS II",
         "area": "Biológicas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 60,
             "pratica": 20,
@@ -8198,7 +8198,7 @@
         "codigo": "6885",
         "nome": "SOCIEDADE, ECONOMIA E AMBIENTE",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -8291,7 +8291,7 @@
         "codigo": "10333",
         "nome": "TCC I EM OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -8368,7 +8368,7 @@
         "codigo": "10335",
         "nome": "TCC II EM OCEANOGRAFIA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 80,
@@ -8393,7 +8393,7 @@
         "codigo": "7342",
         "nome": "TCC II PARA ENGENHARIAS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -8418,7 +8418,7 @@
         "codigo": "10550",
         "nome": "TÉCNICAS ANALÍTICAS APLICADAS NA DETERMINAÇÃO DE POLUENTES ORGÂNICOS",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -8443,7 +8443,7 @@
         "codigo": "5955",
         "nome": "TÉCNICAS DE AMOSTRAGEM SUBAQUÁTICA",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 16,
             "pratica": 24,
@@ -8480,7 +8480,7 @@
         "codigo": "9560",
         "nome": "TÉCNICAS DE ANÁLISE DE BACIAS SEDIMENTARES",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
@@ -8505,7 +8505,7 @@
         "codigo": "5424",
         "nome": "TÉCNICAS DE CARACTERIZAÇÃO DE MATERIAIS I",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -8542,7 +8542,7 @@
         "codigo": "6139",
         "nome": "TÉCNICAS DE CARACTERIZAÇÃO DE MATERIAIS II",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -8579,7 +8579,7 @@
         "codigo": "9670",
         "nome": "TÉCNICAS DE CONTENÇÃO DE VAZAMENTO",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 32,
             "pratica": 8,
@@ -8608,7 +8608,7 @@
         "codigo": "9937",
         "nome": "TÉCNICAS DE CONTROLE DE POLUIÇÃO ATMOSFÉRICA",
         "area": "Ambientais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -8633,7 +8633,7 @@
         "codigo": "8992",
         "nome": "TÉCNICAS DE DATAÇÕES APLICADAS AOS ESTUDOS PALEOAMBIENTAIS E PALEOCLIMÁTICOS",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -8662,7 +8662,7 @@
         "codigo": "5300",
         "nome": "TÉCNICAS DE NEGOCIAÇÃO",
         "area": "Gestão e Negócios",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -8732,7 +8732,7 @@
         "codigo": "5959",
         "nome": "TECNOLOGIA QUÍMICA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -8808,7 +8808,7 @@
         "codigo": "10796",
         "nome": "TERMODINÂMICA",
         "area": "Exatas",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -8909,7 +8909,7 @@
         "codigo": "5530",
         "nome": "TÓPICOS DE PSICOLOGIA, INTERFACE COM PROFISSÕES DO MAR",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -8938,7 +8938,7 @@
         "codigo": "7963",
         "nome": "TOPOGRAFIA E GEODÉSIA",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -8963,7 +8963,7 @@
         "codigo": "9953",
         "nome": "TRABALHO DE CONCLUSÃO DE CURSO 1 DA EAP",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -8988,7 +8988,7 @@
         "codigo": "9957",
         "nome": "TRABALHO DE CONCLUSÃO DE CURSO 2 DA EAP",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 0,
             "pratica": 40,
@@ -9013,7 +9013,7 @@
         "codigo": "5048",
         "nome": "TRABALHO RELACIONADO AO PORTO E MAR: PROFISSÕES DAS CIÊNCIAS DO MAR",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -9042,7 +9042,7 @@
         "codigo": "5958",
         "nome": "TRATAMENTO DE EFLUENTES",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 40,
             "pratica": 0,
@@ -9071,7 +9071,7 @@
         "codigo": "9942",
         "nome": "TRATAMENTO DE RESÍDUOS SÓLIDOS",
         "area": "Engenharias",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 28,
             "pratica": 12,
@@ -9096,7 +9096,7 @@
         "codigo": "9727",
         "nome": "TRATAMENTO JURÍDICO DOS RESÍDUOS SÓLIDOS NO BRASIL",
         "area": "Humanas e Sociais",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 30,
             "pratica": 10,
@@ -9125,7 +9125,7 @@
         "codigo": "9847",
         "nome": "USOS E PRESSÕES EM SISTEMAS SOCIOECOLÓGICOS MARINHOS",
         "area": "Ciências do Mar",
-        "descricao": "Sem docente, ou o docente ainda não preencheu as sugestões.",
+        "descricao": "",
         "carga_horaria": {
             "teorica": 20,
             "pratica": 20,
