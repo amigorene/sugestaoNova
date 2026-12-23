@@ -113,19 +113,19 @@
         ]
     },
     {
-        "codigo": "10962",
-        "nome": "ANATOMIA COMPARADA DE VERTEBRADOS MARINHOS",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 30,
-            "pratica": 10,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
@@ -171,21 +171,17 @@
         ]
     },
     {
-        "codigo": "6469",
-        "nome": "APROVEITAMENTO DE RECURSO SOLAR",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 60,
-            "pratica": 20,
-            "extensao": 0,
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
             {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
@@ -409,36 +405,23 @@
         ]
     },
     {
-        "codigo": "10768",
-        "nome": "BASES DA MATEMÁTICA E ESTATÍSTICA",
-        "area": "Exatas",
-        "descricao": "",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
+        "descricao": "R",
         "carga_horaria": {
-            "teorica": 60,
+            "teorica": 0,
             "pratica": 20,
-            "extensao": 0,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "1"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "1"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "1"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "1"
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "É uma UC fixa do primeiro semestre."
         ],
         "palavras_chave": [
         ],
@@ -592,32 +575,23 @@
         ]
     },
     {
-        "codigo": "5964",
-        "nome": "BIOGEOQUÍMICA AMBIENTAL",
-        "area": "Ambientais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "6"
             }
         ],
         "observacoes": [
-            "Alguns conceitos de química são importantes para seguir com o conteúdo."
         ],
         "palavras_chave": [
         ],
@@ -727,32 +701,23 @@
         ]
     },
     {
-        "codigo": "5303",
-        "nome": "BIOLOGIA MOLECULAR BÁSICA",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
             "teorica": 0,
-            "pratica": 40,
-            "extensao": 0,
-            "total": 40
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "Biologia Molecular Básica é uma UC totalmente prática onde executamos experimentos com a molécula de DNA. A UC Fundamentos da Biologia trabalha os conceitos teóricos sobre o DNA, de modo que cursá-la antes facilita o aprendizado da Biologia Molecular, entretanto, qualquer pessoa que tenha conhecimento sobre a estrutura da molécula de DNA e suas funções consegue acompanhar a Biologia Molecular Básica."
         ],
         "palavras_chave": [
         ],
@@ -1009,7 +974,7 @@
         "palavras_chave": [
         ],
         "recomendacoes": [
-            "Só pode ser cursado no primeiro semestre."
+            "SÓ PODE SER CURSADO NO PRIMEIRO SEMESTRE."
         ]
     },
     {
@@ -1038,23 +1003,19 @@
         ]
     },
     {
-        "codigo": "9926",
-        "nome": "CARACTERIZAÇÃO DOS PARÂMETROS DE QUALIDADE DA ÁGUA",
-        "area": "Ambientais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "7"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -1164,19 +1125,19 @@
         ]
     },
     {
-        "codigo": "8001",
-        "nome": "CATÁLISE HETEROGÊNEA E ADSORVENTES INDUSTRIAIS",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
@@ -1278,20 +1239,20 @@
         ]
     },
     {
-        "codigo": "9928",
-        "nome": "CINÉTICA E REATORES QUÍMICOS E BIOQUÍMICO",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "7"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -1309,36 +1270,23 @@
         ]
     },
     {
-        "codigo": "5951",
-        "nome": "CLIMATOLOGIA",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
         "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
+            "teorica": 20,
+            "pratica": 60,
             "extensao": 0,
-            "total": 40
+            "total": 80
         },
         "ofertas": [
-            {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
             {
                 "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "No IMar estão organizadas da seguinte forma: Ciências Atmosféricas - Fenômenos de tempo (escala temporal curta, minutos até poucos dias); Climatologia - Fenômenos climáticos (escala temporal longa, maior que várias semanas) e relação com fenômenos de tempo. Ou seja, como as UCs são dependentes, mas não há pré-requisito, a sugestão é cursar em semestres diferentes primeiro Ciências Atmosféricas e depois Climatologia, pois pode melhorar o aproveitamento."
         ],
         "palavras_chave": [
         ],
@@ -1613,23 +1561,19 @@
         ]
     },
     {
-        "codigo": "6133",
-        "nome": "CULTIVO DE ORGANISMOS AQUÁTICOS",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 36,
-            "pratica": 4,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
@@ -1800,20 +1744,20 @@
         ]
     },
     {
-        "codigo": "10329",
-        "nome": "DINÂMICA DOS OCEANOS",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
-            "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "8"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -1829,19 +1773,19 @@
         ]
     },
     {
-        "codigo": "9959",
-        "nome": "DIREITO DO PETRÓLEO, GÁS E RECURSOS RENOVÁVEIS",
-        "area": "Humanas e Sociais",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
+        "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
             "teorica": 20,
-            "pratica": 0,
+            "pratica": 60,
             "extensao": 0,
-            "total": 20
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
+                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -1929,24 +1873,23 @@
         ]
     },
     {
-        "codigo": "10889",
-        "nome": "ECOLOGIA MICROBIANA MARINHA",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 32,
-            "pratica": 8,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "Introdução à Biologia tbm ajuda, mas é obrigatória do primeiro termo então todos devem ter cursado"
         ],
         "palavras_chave": [
         ],
@@ -2083,36 +2026,23 @@
         ]
     },
     {
-        "codigo": "5011",
-        "nome": "EMPREENDEDORISMO",
-        "area": "Gestão e Negócios",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 16,
-            "pratica": 24,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "5"
             }
         ],
         "observacoes": [
-            "Não há necessidade de pré-requisito formal. Recomenda-se, contudo, que o estudante tenha cursado previamente ou esteja cursando UCs que ofereçam base sobre Ciências do Mar, sustentabilidade, sociedade, cultura, zona costeira e identificação de problemas socioambientais. Sugere-se como percurso recomendado: Princípios de Ciência e Tecnologia do Mar, Sociedade e Cultura, Sustentabilidade do Oceano e Meio Ambiente, Desenvolvimento na Zona Costeira e Planejamento Estratégico. Como UCs simultâneas, são especialmente úteis Metodologia Científica, Usos e Pressões em Sistemas Socioecológicos Marinhos, Gestão Costeira Integrada e Gestão de Negócios Portuários e Marítimos. A justificativa é que a UC Empreendedorismo exige capacidade de reconhecer problemas, propor soluções, trabalhar em equipe, comunicar ideias e transformar conhecimento técnico-científico em proposta de valor com responsabilidade socioambiental."
         ],
         "palavras_chave": [
         ],
@@ -2187,24 +2117,23 @@
         ]
     },
     {
-        "codigo": "10787",
-        "nome": "ENGENHARIA DA QUALIDADE DO AR",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "7"
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "No IMar estão organizadas da seguinte forma: Ciências Atmosféricas - Fenômenos de tempo (escala temporal curta, minutos até poucos dias); Climatologia - Fenômenos climáticos (escala temporal longa, maior que várias semanas) e relação com fenômenos de tempo; Engenharia da Qualidade do Ar - Relação entre os fenômenos de diferentes escalas e a dispersão de poluentes. Ou seja, como as UCs são dependentes, mas não há pré-requisito, a sugestão é cursar em semestres diferentes, primeiro Ciências Atmosféricas, depois Climatologia e, finalmente, Engenharia da Qualidade do Ar, pois pode melhorar o aproveitamento."
         ],
         "palavras_chave": [
         ],
@@ -2239,20 +2168,20 @@
         ]
     },
     {
-        "codigo": "10803",
-        "nome": "ENGENHARIA DE RESERVATÓRIO DE PETRÓLEO",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 40,
-            "extensao": 0,
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "9"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -2303,20 +2232,20 @@
         ]
     },
     {
-        "codigo": "10805",
-        "nome": "ENGENHARIA SUBMARINA",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "10"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -2328,36 +2257,23 @@
         ]
     },
     {
-        "codigo": "10783",
-        "nome": "EQUAÇÕES DIFERENCIAIS I",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 20,
+            "pratica": 10,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "4"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "4"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "4"
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "Pode ser cursada junto com FVV II, que também será ofertada em 2026/2."
         ],
         "palavras_chave": [
         ],
@@ -2642,32 +2558,20 @@
         ]
     },
     {
-        "codigo": "5081",
-        "nome": "FENÔMENOS DO CONTÍNUO",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "5"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "5"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "5"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -2719,28 +2623,20 @@
         ]
     },
     {
-        "codigo": "6132",
-        "nome": "FENÔMENOS ELETROMAGNÉTICOS",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "5"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "5"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -2759,36 +2655,23 @@
         ]
     },
     {
-        "codigo": "5309",
-        "nome": "FENÔMENOS FÍSICO-QUÍMICOS",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 20,
+            "pratica": 10,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "4"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "4"
             }
         ],
         "observacoes": [
-            "A UC de Fenômenos Físico-Químicos é uma UC que versa sobre os conceitos básicos de termodinâmica química (leis da termodinâmica, Trabalho, calor, energia interna, Entalpia, entropia e energia livre de Gibbs), cinética química (reações de 1a e 2a ordem) e eletroquímica (células eletrouímicas galvânicas espontâneas, baterias, e eletrolíticas, processos eletrolíticos, lei de Faraday). Assim, conhecimentos prévios de  número atômico, tabela periódica, massa molar, estequiometria, molaridade, concentração tipos de ligação, equilíbrio químico, asssim como calculos de logarítimo e frações  e derivadas de 1a e segunda ordem são bases para um bom desenvolvimento da UC"
         ],
         "palavras_chave": [
         ],
@@ -2802,32 +2685,20 @@
         ]
     },
     {
-        "codigo": "4814",
-        "nome": "FENÔMENOS MECÂNICOS I",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
+            "teorica": 0,
             "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "3"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "3"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "3"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -2840,31 +2711,19 @@
         ]
     },
     {
-        "codigo": "4960",
-        "nome": "FENÔMENOS MECÂNICOS II",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
+            "teorica": 0,
             "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "4"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "4"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -2929,31 +2788,19 @@
         ]
     },
     {
-        "codigo": "5526",
-        "nome": "FENÔMENOS TÉRMICOS",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "6"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "6"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -3022,32 +2869,20 @@
         ]
     },
     {
-        "codigo": "10771",
-        "nome": "FÍSICA GERAL",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 60,
+            "teorica": 0,
             "pratica": 20,
-            "extensao": 0,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "2"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "2"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "2"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "2"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -3059,20 +2894,20 @@
         ]
     },
     {
-        "codigo": "9559",
-        "nome": "FLUÍDOS DE PERFURAÇÃO E COMPLETAÇÃO",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 60,
-            "pratica": 20,
-            "extensao": 0,
+            "teorica": 20,
+            "pratica": 10,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "8"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -3172,36 +3007,23 @@
         ]
     },
     {
-        "codigo": "4820",
-        "nome": "FUNÇÕES DE UMA VARIÁVEL",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 80,
-            "pratica": 0,
-            "extensao": 0,
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "2"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "2"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "2"
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "Serve de base para as exatas, se você se esforçar nesta UC será muito bom para as outras UC's. Evite fazer as outras UC's antes desta."
         ],
         "palavras_chave": [
         ],
@@ -3210,36 +3032,23 @@
         ]
     },
     {
-        "codigo": "6202",
-        "nome": "FUNÇÕES DE VÁRIAS VARIÁVEIS I",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
         "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 80,
-            "pratica": 0,
+            "teorica": 20,
+            "pratica": 60,
             "extensao": 0,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "3"
-            },
-            {
-                "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "3"
-            },
-            {
                 "curso": "OCEANOGRAFIA",
-                "semestre": "3"
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "Revise os conteúdos do ensino médio."
         ],
         "palavras_chave": [
         ],
@@ -3249,13 +3058,13 @@
         ]
     },
     {
-        "codigo": "10780",
-        "nome": "FUNÇÕES DE VÁRIAS VARIÁVEIS II",
-        "area": "Exatas",
+        "codigo": "5953",
+        "nome": "ANÁLISE DE IMPACTO E MONITORAMENTO AMBIENTAL",
+        "area": "Ambientais",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
+            "teorica": 20,
+            "pratica": 20,
             "extensao": 0,
             "total": 40
         },
@@ -3266,11 +3075,15 @@
             },
             {
                 "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "4"
+                "semestre": "E"
             },
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "4"
+                "semestre": "E"
+            },
+            {
+                "curso": "OCEANOGRAFIA",
+                "semestre": "6"
             }
         ],
         "observacoes": [
@@ -3544,15 +3357,15 @@
         ]
     },
     {
-        "codigo": "10976",
-        "nome": "GEOFÍSICA AMBIENTAL",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
+            "teorica": 0,
             "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
@@ -3561,7 +3374,6 @@
             }
         ],
         "observacoes": [
-            "As matemáticas não são imprescindíveis, contudo é desejável que o aluno já tenha noções de cálculo diferencial e integral. É interessante que o aluno tenha cursado a Geofisica aplicada às Ciências do Mar, mas não é obrigatório."
         ],
         "palavras_chave": [
         ],
@@ -3574,24 +3386,23 @@
         ]
     },
     {
-        "codigo": "10423",
-        "nome": "GEOFÍSICA APLICADA A EXPLORAÇÃO DE HIDROCARBONETOS",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
             "teorica": 20,
-            "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "pratica": 10,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "As matemáticas não são imprescindíveis, contudo é desejável que o aluno já tenha noções de cálculo diferencial e integral. É interessante que o aluno tenha cursado a Geofisica aplicada às Ciências do Mar, mas não é obrigatório."
         ],
         "palavras_chave": [
         ],
@@ -3604,28 +3415,23 @@
         ]
     },
     {
-        "codigo": "10156",
-        "nome": "GEOFÍSICA GERAL E APLICAÇÕES ÀS CIÊNCIAS DO MAR",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 30,
-            "pratica": 10,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 0,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "As matemáticas não são imprescindíveis, contudo é desejável que o aluno já tenha noções de cálculo diferencial e integral. "
         ],
         "palavras_chave": [
         ],
@@ -3666,31 +3472,19 @@
         ]
     },
     {
-        "codigo": "7968",
-        "nome": "GEOLOGIA DO QUATERNÁRIO",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 8,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -3740,32 +3534,20 @@
         ]
     },
     {
-        "codigo": "6153",
-        "nome": "GEOLOGIA MARINHA COSTEIRA",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 32,
-            "pratica": 8,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "4"
             }
         ],
         "observacoes": [
@@ -3864,31 +3646,19 @@
         ]
     },
     {
-        "codigo": "5957",
-        "nome": "GEOPROCESSAMENTO",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 32,
-            "pratica": 8,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "6"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "4"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -3981,24 +3751,20 @@
         ]
     },
     {
-        "codigo": "5541",
-        "nome": "GESTÃO COSTEIRA INTEGRADA",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "3"
             }
         ],
         "observacoes": [
@@ -4126,28 +3892,23 @@
         ]
     },
     {
-        "codigo": "9934",
-        "nome": "GESTÃO ECOSSISTÊMICA",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "8"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "Como uma UC de 2° ciclo (Engenharia Ambiental), naturalmente a UC Gestão Ecossistêmica parte do pressuposto de que os(as) estudantes já são BIs em CTMar e, portanto, já cursaram todas as fixas, mais um amplo elenco de eletivas à sua escolha no BICTMar. Desta forma, na prática, os estudantes que chegam à UC de Gestão Ecossistêmica obrigatoriamente já terão cursado a maior parte das UCs aqui listadas; ainda, elas compõem aqui essa lista com o intuito de elucidar aquelas UCs com conteúdos mais próximos, diretamente complementares aos de Gestão Ecossistêmica."
         ],
         "palavras_chave": [
         ],
@@ -4184,24 +3945,20 @@
         ]
     },
     {
-        "codigo": "6270",
-        "nome": "HIDRÁULICA",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "8"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -4214,20 +3971,20 @@
         ]
     },
     {
-        "codigo": "9941",
-        "nome": "HIDROLOGIA",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 20,
+            "pratica": 10,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "9"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -4335,20 +4092,20 @@
         ]
     },
     {
-        "codigo": "9936",
-        "nome": "INFRAESTRUTURA PORTUÁRIA I",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "8"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -4445,24 +4202,23 @@
         ]
     },
     {
-        "codigo": "10331",
-        "nome": "INTERAÇÃO OCEANO-ATMOSFERA",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
+            "teorica": 0,
             "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "8"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "No IMar estão organizadas da seguinte forma: Ciências Atmosféricas - Fenômenos de tempo (escala temporal curta, minutos até poucos dias); Climatologia - Fenômenos climáticos (escala temporal longa, maior que várias semanas) e relação com fenômenos de tempo; Interação Oceano-Atmosfera -  Relação entre os fenômenos atmosféricos de diferentes escalas e as camadas superficial e subsuperficial do oceano. Ou seja, como as UCs são dependentes, mas não há pré-requisito, a sugestão é cursar em semestres diferentes, primeiro Ciências Atmosféricas, depois Climatologia e, finalmente, Interação Oceano-Atmosfera, pois pode melhorar o aproveitamento."
         ],
         "palavras_chave": [
         ],
@@ -4472,32 +4228,20 @@
         ]
     },
     {
-        "codigo": "4823",
-        "nome": "INTERAÇÕES HOMEM-TECNOLOGIA-AMBIENTE",
-        "area": "Humanas e Sociais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 20,
+            "pratica": 10,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "4"
             }
         ],
         "observacoes": [
@@ -4509,32 +4253,20 @@
         ]
     },
     {
-        "codigo": "5295",
-        "nome": "INTRODUÇÃO À AQUICULTURA",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 36,
-            "pratica": 4,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 0,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "5"
             }
         ],
         "observacoes": [
@@ -4547,31 +4279,19 @@
         ]
     },
     {
-        "codigo": "7965",
-        "nome": "INTRODUÇÃO A BANCO DE DADOS",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
+            "teorica": 0,
             "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -4646,32 +4366,20 @@
         ]
     },
     {
-        "codigo": "7634",
-        "nome": "INTRODUÇÃO À DINÂMICA DOS OCEANOS",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "6"
             }
         ],
         "observacoes": [
@@ -4930,31 +4638,19 @@
         ]
     },
     {
-        "codigo": "7966",
-        "nome": "INTRODUÇÃO À MINERAÇÃO DE DADOS",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -5099,36 +4795,23 @@
         ]
     },
     {
-        "codigo": "5543",
-        "nome": "INTRODUÇÃO AOS PROCESSOS QUÍMICOS",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "5"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "5"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "de preferência, levar essas disciplinas no final do BICT-Mar. "
         ],
         "palavras_chave": [
         ],
@@ -5223,36 +4906,23 @@
         ]
     },
     {
-        "codigo": "10781",
-        "nome": "LABORATÓRIO DE FENÔMENOS DA FÍSICA I",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
             "teorica": 0,
-            "pratica": 40,
-            "extensao": 0,
-            "total": 40
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "5"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "5"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "5"
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "Elas podem ser cursadas junto com o laboratório."
         ],
         "palavras_chave": [
         ],
@@ -5262,28 +4932,20 @@
         ]
     },
     {
-        "codigo": "10782",
-        "nome": "LABORATÓRIO DE FENÔMENOS DA FÍSICA II",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 0,
-            "pratica": 40,
-            "extensao": 0,
-            "total": 40
+            "teorica": 20,
+            "pratica": 10,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "6"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "6"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6031,20 +5693,20 @@
         ]
     },
     {
-        "codigo": "9565",
-        "nome": "MÉTODOS PARA ANÁLISE DE PETRÓLEO",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "11"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6082,31 +5744,19 @@
         ]
     },
     {
-        "codigo": "6150",
-        "nome": "MODELAGEM NUMÉRICA",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
+            "teorica": 0,
             "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "6"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "6"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -6309,20 +5959,20 @@
         ]
     },
     {
-        "codigo": "10330",
-        "nome": "ONDAS NO MAR",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
-            "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "8"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6340,20 +5990,20 @@
         ]
     },
     {
-        "codigo": "10798",
-        "nome": "OPERAÇÕES UNITÁRIAS",
-        "area": "Engenharias",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
+        "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
+            "teorica": 20,
+            "pratica": 60,
             "extensao": 0,
-            "total": 40
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "8"
+                "curso": "OCEANOGRAFIA",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6466,20 +6116,20 @@
         ]
     },
     {
-        "codigo": "10797",
-        "nome": "PERFURAÇÃO DE POÇOS I",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "7"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6628,36 +6278,23 @@
         ]
     },
     {
-        "codigo": "5087",
-        "nome": "PLANEJAMENTO ESTRATÉGICO",
-        "area": "Gestão e Negócios",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "A UC Planejamento Estratégico não exige pré-requisito formal. Contudo, recomenda-se que os estudantes tenham cursado, preferencialmente antes, Gestão de Negócios Portuários e Marítimos, por sua relação direta com fundamentos de administração, comportamento organizacional, cultura organizacional e gestão estratégica. Também são recomendáveis, antes ou simultaneamente, Gestão Costeira Integrada, Metodologia Científica, Meio Ambiente e Desenvolvimento na Zona Costeira e Usos e Pressões em Sistemas Socioecológicos Marinhos, pois fornecem repertório sobre governança, análise de problemas, desenvolvimento sustentável, sistemas socioecológicos, políticas públicas e produção de evidências. Como UCs simultâneas, Tópicos de Direito Ambiental e do Mar e TCC I podem dialogar bem com os conteúdos de planejamento, metas, indicadores e plano de ação."
         ],
         "palavras_chave": [
         ],
@@ -6693,36 +6330,23 @@
         ]
     },
     {
-        "codigo": "5966",
-        "nome": "POLUIÇÃO MARINHA E MÉTODOS INTEGRADOS DE AVALIAÇÃO",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "5"
             }
         ],
         "observacoes": [
-            "A UC de Poluição Marinha e Métodos de Avaliação pode ser cursada em qualquer termo. As sugestões de UCs aqui apresentadas são para um melhor aproveitamento dos conteúdos da UC de Poluição, a partir de uma observação de que os estudantes que já passaram pelas UCs básicas de Biologia e Química aproveitam melhor a UC de Poluição. Mas não é mandatório; a UC é ministrada de forma que todos possam cursá-la sem pré-requisitos."
         ],
         "palavras_chave": [
         ],
@@ -6795,31 +6419,19 @@
         ]
     },
     {
-        "codigo": "6151",
-        "nome": "PRINCÍPIOS DE GEOLOGIA SEDIMENTAR",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 32,
-            "pratica": 8,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "4"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -6832,32 +6444,20 @@
         ]
     },
     {
-        "codigo": "9841",
-        "nome": "PRINCÍPIOS DE QUÍMICA ORGÂNICA",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
         "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
+            "teorica": 20,
+            "pratica": 60,
             "extensao": 0,
-            "total": 40
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "2"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "2"
-            },
-            {
-                "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "2"
-            },
-            {
                 "curso": "OCEANOGRAFIA",
-                "semestre": "2"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6869,13 +6469,13 @@
         ]
     },
     {
-        "codigo": "5290",
-        "nome": "PROBABILIDADE E ESTATÍSTICA",
-        "area": "Exatas",
+        "codigo": "5953",
+        "nome": "ANÁLISE DE IMPACTO E MONITORAMENTO AMBIENTAL",
+        "area": "Ambientais",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
+            "teorica": 20,
+            "pratica": 20,
             "extensao": 0,
             "total": 40
         },
@@ -6886,15 +6486,15 @@
             },
             {
                 "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "3"
+                "semestre": "E"
             },
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "3"
+                "semestre": "E"
             },
             {
                 "curso": "OCEANOGRAFIA",
-                "semestre": "3"
+                "semestre": "6"
             }
         ],
         "observacoes": [
@@ -6906,20 +6506,20 @@
         ]
     },
     {
-        "codigo": "10806",
-        "nome": "PROCESSAMENTO PRIMÁRIO DE PETRÓLEO",
-        "area": "Engenharias",
+        "codigo": "5653",
+        "nome": "ANÁLISE INSTITUCIONAL",
+        "area": "Humanas e Sociais",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
+            "teorica": 10,
+            "pratica": 30,
             "extensao": 0,
             "total": 40
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "10"
+                "curso": "Bict-Mar",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -6956,15 +6556,15 @@
         ]
     },
     {
-        "codigo": "8144",
-        "nome": "PRODUÇÃO MAIS LIMPA",
-        "area": "Ambientais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
@@ -7106,20 +6706,20 @@
         ]
     },
     {
-        "codigo": "10774",
-        "nome": "PTCC BICTMAR",
-        "area": "Interdisciplinar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 20
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "4"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -7160,36 +6760,23 @@
         ]
     },
     {
-        "codigo": "9846",
-        "nome": "QUÍMICA ANALÍTICA GERAL",
-        "area": "Exatas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 0,
-            "extensao": 0,
-            "total": 40
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "3"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "3"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
         "observacoes": [
-            "A UC de Química Analítica Geral é uma UC que versa sobre os conceitos básicos de equilíbrio químico (ácido-base, complexação, precitipação e óxido-redução) por meio de cálculos quantitativos e a técnica analítica de volumetria (titulação). Assim, conhecimentos prévios de  número atômico, tabela periódica, massa molar, estequiometria, molaridade, concentração tipos de ligação asssim como calculos de logarítimo e frações são bases para um bom desenvolvimento da UC"
         ],
         "palavras_chave": [
         ],
@@ -7367,19 +6954,19 @@
         ]
     },
     {
-        "codigo": "6468",
-        "nome": "REFINO DE PETRÓLEO",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 60,
-            "pratica": 20,
-            "extensao": 0,
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
+                "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
             }
         ],
@@ -7671,20 +7258,20 @@
         ]
     },
     {
-        "codigo": "7350",
-        "nome": "SIMULAÇÃO E MODELAGEM DE RESERVATÓRIOS",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
-            "pratica": 60,
-            "extensao": 0,
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "10"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -7956,20 +7543,20 @@
         ]
     },
     {
-        "codigo": "10322",
-        "nome": "SISTEMAS PELÁGICOS I",
-        "area": "Biológicas",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 60,
-            "pratica": 20,
-            "extensao": 5,
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "7"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -8011,32 +7598,20 @@
         ]
     },
     {
-        "codigo": "9837",
-        "nome": "SOCIEDADE E CULTURA",
-        "area": "Humanas e Sociais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 20,
+            "teorica": 0,
             "pratica": 20,
-            "extensao": 0,
-            "total": 40
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "1"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "1"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "1"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "1"
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -8048,23 +7623,19 @@
         ]
     },
     {
-        "codigo": "9932",
-        "nome": "SOCIEDADE HUMANA E MEIO AMBIENTE",
-        "area": "Humanas e Sociais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 0,
-            "pratica": 80,
+            "teorica": 20,
+            "pratica": 10,
             "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -8106,31 +7677,19 @@
         ]
     },
     {
-        "codigo": "9842",
-        "nome": "SUSTENTABILIDADE DO OCEANO",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 40,
+            "teorica": 0,
+            "pratica": 80,
             "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -8143,24 +7702,23 @@
         ]
     },
     {
-        "codigo": "10775",
-        "nome": "TCC I BICTMAR",
-        "area": "Interdisciplinar",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
+        "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 10,
-            "pratica": 10,
+            "teorica": 20,
+            "pratica": 60,
             "extensao": 0,
-            "total": 20
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "5"
+                "curso": "OCEANOGRAFIA",
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "Pré-requisito obrigatório."
         ],
         "palavras_chave": [
         ],
@@ -8194,20 +7752,20 @@
         ]
     },
     {
-        "codigo": "6955",
-        "nome": "TCC I PARA ENGENHARIAS",
-        "area": "Engenharias",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
             "teorica": 0,
-            "pratica": 40,
-            "extensao": 0,
-            "total": 40
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "11"
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
@@ -8220,24 +7778,23 @@
         ]
     },
     {
-        "codigo": "10776",
-        "nome": "TCC II BICTMAR",
-        "area": "Interdisciplinar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 10,
+            "teorica": 20,
             "pratica": 10,
-            "extensao": 0,
-            "total": 20
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": ""
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
             }
         ],
         "observacoes": [
-            "Pré-requisito Obrigatório"
         ],
         "palavras_chave": [
         ],
@@ -8573,31 +8130,19 @@
         ]
     },
     {
-        "codigo": "10132",
-        "nome": "TÉCNICAS E PRÁTICAS DE NEGOCIAÇÃO",
-        "area": "Gestão e Negócios",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 10,
-            "pratica": 70,
+            "teorica": 0,
+            "pratica": 80,
             "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -8647,31 +8192,19 @@
         ]
     },
     {
-        "codigo": "9849",
-        "nome": "TECNOLOGIAS E ESTRATÉGIAS PARA GESTÃO DE SISTEMAS MARINHOS E COSTEIROS",
-        "area": "Ciências do Mar",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 40,
-            "pratica": 40,
+            "teorica": 0,
+            "pratica": 20,
             "extensao": 80,
             "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
                 "semestre": "E"
             }
         ],
@@ -8709,32 +8242,20 @@
         ]
     },
     {
-        "codigo": "5531",
-        "nome": "TÓPICOS DE DIREITO AMBIENTAL E DIREITO DO MAR",
-        "area": "Humanas e Sociais",
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 36,
-            "pratica": 4,
-            "extensao": 2,
-            "total": 40
+            "teorica": 0,
+            "pratica": 80,
+            "extensao": 80,
+            "total": 80
         },
         "ofertas": [
             {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
                 "curso": "ENGENHARIA AMBIENTAL",
                 "semestre": "E"
-            },
-            {
-                "curso": "OCEANOGRAFIA",
-                "semestre": "5"
             }
         ],
         "observacoes": [
@@ -8748,29 +8269,17 @@
         ]
     },
     {
-        "codigo": "5982",
-        "nome": "TÓPICOS DE HUMANIDADES E INTERFACE COM CIÊNCIA E TECNOLOGIA",
-        "area": "Humanas e Sociais",
+        "codigo": "10553",
+        "nome": "ANÁLISE DE DADOS E MODELAGEM NUMÉRICA EM OCEANOGRAFIA",
+        "area": "Exatas",
         "descricao": "",
         "carga_horaria": {
-            "teorica": 28,
-            "pratica": 12,
+            "teorica": 20,
+            "pratica": 60,
             "extensao": 0,
-            "total": 40
+            "total": 80
         },
         "ofertas": [
-            {
-                "curso": "Bict-Mar",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA DE PETRÓLEO",
-                "semestre": "E"
-            },
-            {
-                "curso": "ENGENHARIA AMBIENTAL",
-                "semestre": "E"
-            },
             {
                 "curso": "OCEANOGRAFIA",
                 "semestre": "E"
@@ -9035,6 +8544,30 @@
         ],
         "recomendacoes": [
             "Sem docente, ou o docente ainda não preencheu as sugestões."
+        ]
+    },
+    {
+        "codigo": "9950",
+        "nome": "ÁGUA E SAÚDE",
+        "area": "Saúde",
+        "descricao": "",
+        "carga_horaria": {
+            "teorica": 0,
+            "pratica": 20,
+            "extensao": 80,
+            "total": 80
+        },
+        "ofertas": [
+            {
+                "curso": "ENGENHARIA AMBIENTAL",
+                "semestre": "E"
+            }
+        ],
+        "observacoes": [
+        ],
+        "palavras_chave": [
+        ],
+        "recomendacoes": [
         ]
     }
 ]
